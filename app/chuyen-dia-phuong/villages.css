@@ -1,0 +1,609 @@
+
+/* ==================================================
+   01. VILLAGE HERO
+   ================================================== */
+
+.villageExperience {
+  padding: 10px 6vw 0;
+  background: var(--paper);
+}
+
+.villageHero {
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.villageCrumb {
+  font-size: 0.8rem;
+  color: var(--brand-blue);
+  text-underline-offset: 4px;
+}
+
+.villageHero h1 {
+  font-size: clamp(3rem, 5.6vw, 6rem);
+  line-height: 1.02;
+  color: var(--brand-red);
+  margin: 28px 0 16px;
+}
+
+.villageSubtitle {
+  max-width: 60ch;
+  font-size: 1.2rem;
+  color: var(--muted);
+}
+
+.villageHero figure {
+  max-width: 900px;
+  margin: 40px 0 0;
+  background: transparent;
+}
+
+.villageHero figure img {
+  display: block;
+  width: 100%;
+  height: clamp(240px, 34vw, 460px);
+  background: transparent;
+  padding: 0;
+}
+
+.villageHero figure.villagePhoto img {
+  object-fit: cover;
+  border-radius: 16px;
+  padding: 10px;
+}
+
+.villageHero figure.villageIllustration img {
+  object-fit: contain;
+  border-radius: 16px;
+}
+
+.villageHero figcaption {
+  margin-top: 12px;
+  font-size: 0.75rem;
+  color: var(--muted);
+  text-align: center;
+}
+
+
+/* ==================================================
+   02. ARTICLE LAYOUT
+   ================================================== */
+
+.villageLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 280px;
+  align-items: start;
+  gap: clamp(2rem, 5vw, 6rem);
+
+  max-width: 1100px;
+  margin: 50px auto 0;
+  padding-bottom: 40px;
+}
+
+.villageArticle {
+  min-width: 0;
+}
+
+.villageArticle section {
+  scroll-margin-top: 120px;
+  padding-bottom: 18px;
+}
+
+.villageArticle h2 {
+  margin: 46px 0 18px;
+
+  font-size: clamp(2rem, 3.4vw, 3.4rem);
+  color: var(--brand-blue);
+}
+
+.villageArticle section:first-child h2 {
+  margin-top: 0;
+}
+
+.villageArticle p {
+  max-width: 66ch;
+  margin: 0 0 18px;
+  line-height: 1.8;
+}
+
+
+/* ==================================================
+   03. MARKDOWN CONTENT
+   ================================================== */
+
+.villageProse {
+  max-width: 66ch;
+  line-height: 1.8;
+  overflow-wrap: break-word;
+}
+
+/* Paragraphs */
+
+.villageProse p {
+  margin: 0 0 1rem;
+}
+
+.villageProse > :last-child {
+  margin-bottom: 0;
+}
+
+/* Text formatting */
+
+.villageProse strong {
+  font-weight: 700;
+}
+
+.villageProse em {
+  font-style: italic;
+}
+
+/* Subheadings */
+
+.villageProse h3,
+.villageProse h4 {
+  margin: 1.5rem 0 0.75rem;
+  line-height: 1.4;
+  color: inherit;
+}
+
+/* Lists */
+
+.villageProse ul,
+.villageProse ol {
+  display: block;
+  list-style-position: outside;
+  padding-left: 1.5rem;
+  margin: 1rem 0;
+}
+
+.villageProse ul {
+  list-style-type: disc;
+}
+
+.villageProse ol {
+  list-style-type: decimal;
+}
+
+.villageProse li {
+  display: list-item;
+  padding-left: 0.25rem;
+  margin-bottom: 0.65rem;
+  line-height: 1.8;
+}
+
+.villageProse li:last-child {
+  margin-bottom: 0;
+}
+
+.villageProse li::marker {
+  color: var(--brand-red);
+}
+
+.villageProse li p {
+  margin: 0;
+}
+
+/* Nested lists */
+
+.villageProse li > ul,
+.villageProse li > ol {
+  margin: 0.5rem 0;
+}
+
+.villageProse ul ul {
+  list-style-type: circle;
+}
+
+
+/* ==================================================
+   04. ARTICLE FOOTER
+   ================================================== */
+
+.villageHistorical {
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.villageArticle .journeySource {
+  display: inline-block;
+  margin-top: 10px;
+}
+
+.villageArticle .journeyTicket {
+  margin-top: 30px;
+  font-family: var(--font-purenotes);
+}
+
+
+/* ==================================================
+   05. STICKY TABLE OF CONTENTS
+   ================================================== */
+
+.villageIndex {
+  position: sticky;
+  top: 120px;
+  align-self: start;
+}
+
+.villageIndexLabel {
+  margin: 0 0 14px;
+
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--brand-red);
+}
+
+.villageIndex nav {
+  display: grid;
+  gap: 2px;
+
+  border-left: 2px solid
+    color-mix(in srgb, var(--brand-blue) 22%, transparent);
+}
+
+.villageIndex nav a {
+  display: grid;
+  grid-template-columns: 2rem 1fr;
+  align-items: baseline;
+  gap: 0.5rem;
+
+  padding: 9px 14px;
+  margin-left: -2px;
+
+  border-left: 2px solid transparent;
+
+  font-size: 0.9rem;
+  line-height: 1.3;
+  text-decoration: none;
+  color: var(--muted);
+
+  transition:
+    color 0.18s,
+    border-color 0.18s;
+}
+
+.villageIndex nav a span {
+  font-size: 0.68rem;
+  font-variant-numeric: tabular-nums;
+  opacity: 0.6;
+}
+
+.villageIndex nav a:hover {
+  color: var(--brand-blue);
+}
+
+.villageIndex nav a.villageIndexActive {
+  color: var(--brand-red);
+  font-weight: 700;
+  border-left-color: var(--brand-red);
+}
+
+.villageIndex nav a.villageIndexActive span {
+  opacity: 1;
+}
+
+
+/* ==================================================
+   06. OTHER VILLAGES
+   ================================================== */
+
+.otherVillages {
+  padding:
+    clamp(3rem, 6vw, 6rem)
+    6vw
+    clamp(4rem, 7vw, 7rem);
+
+  background: var(--paper);
+
+  border-top: 1px solid
+    color-mix(in srgb, var(--brand-blue) 18%, transparent);
+
+  overflow: hidden;
+}
+
+
+/* Marquee */
+
+.ovMarquee {
+  overflow: hidden;
+  margin: 0 -6vw 20px;
+  padding: 1em 0;
+
+  mask: linear-gradient(
+    90deg,
+    transparent,
+    #000 8%,
+    #000 92%,
+    transparent
+  );
+}
+
+.ovTrack {
+  display: flex;
+  gap: clamp(18px, 2.4vw, 46px);
+  width: max-content;
+
+  animation: ovScroll 32s linear infinite;
+}
+
+.ovTrack span {
+  font-family: var(--font-display), sans-serif;
+  font-size: clamp(56px, 11vw, 150px);
+  line-height: 2.3;
+  letter-spacing: -0.02em;
+  white-space: nowrap;
+}
+
+.ovWordOutline {
+  color: transparent;
+
+  -webkit-text-stroke: 2px
+    color-mix(in srgb, var(--brand-blue) 55%, transparent);
+}
+
+.ovWordFilled {
+  color: var(--ink);
+}
+
+
+/* Section heading */
+
+.ovHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+
+  margin: 8px 0 32px;
+}
+
+.ovHeading {
+  margin: 0;
+
+  font-family: var(--font-display), sans-serif;
+  font-size: clamp(2rem, 4vw, 3.4rem);
+  font-style: normal;
+  line-height: 1.05;
+  color: var(--brand-red);
+}
+
+
+/* Navigation controls */
+
+.ovControls {
+  display: flex;
+  flex-shrink: 0;
+  gap: 12px;
+}
+
+.ovControls button {
+  display: grid;
+  place-items: center;
+
+  width: 52px;
+  height: 52px;
+
+  border: 1.5px solid var(--brand-blue);
+  border-radius: 50%;
+
+  background: var(--paper);
+  color: var(--brand-blue);
+
+  transition:
+    background 0.18s,
+    color 0.18s,
+    transform 0.18s;
+}
+
+.ovControls button:hover {
+  background: var(--brand-blue);
+  color: var(--paper);
+}
+
+.ovControls button:active {
+  transform: scale(0.94);
+}
+
+.ovControls button svg {
+  width: 22px;
+  height: 22px;
+}
+
+
+/* Village carousel */
+
+.ovViewport {
+  overflow: hidden;
+}
+
+.ovRow {
+  display: flex;
+  gap: clamp(1.2rem, 2.4vw, 2.4rem);
+
+  animation: ovFade 0.38s var(--ease-signature);
+}
+
+.ovCard {
+  flex: 0 0 clamp(200px, 21vw, 248px);
+
+  text-decoration: none;
+  color: inherit;
+
+  transition: transform 0.22s;
+}
+
+.ovCard:hover {
+  transform: translateY(-6px);
+}
+
+.ovCardMedia {
+  display: grid;
+  place-items: center;
+
+  aspect-ratio: 4 / 5;
+  padding: 22px;
+
+  background: var(--brand-sky);
+  border-radius: 16px;
+  box-shadow: 0 10px 26px rgba(42, 65, 119, 0.14);
+
+  overflow: hidden;
+}
+
+.ovCardMedia img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.ovCard h3 {
+  margin: 16px 0 6px;
+
+  font-family: var(--font-display), sans-serif;
+  font-size: 1.3rem;
+  line-height: 1.1;
+  color: var(--brand-blue);
+}
+
+.ovCard p {
+  margin: 0;
+
+  font-size: 0.88rem;
+  color: var(--brand-red);
+}
+
+
+/* ==================================================
+   07. ANIMATIONS
+   ================================================== */
+
+@keyframes ovScroll {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes ovFade {
+  from {
+    opacity: 0;
+    transform: translateX(26px);
+  }
+
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+
+/* ==================================================
+   08. RESPONSIVE — TABLET
+   ================================================== */
+
+@media (max-width: 860px) {
+
+  .villageLayout {
+    grid-template-columns: 1fr;
+    gap: 0;
+    margin-top: 30px;
+  }
+
+  .villageIndex {
+    position: static;
+    order: -1;
+    margin-bottom: 30px;
+  }
+
+  .villageIndex nav {
+    grid-auto-flow: column;
+    grid-auto-columns: max-content;
+    gap: 8px;
+
+    padding-bottom: 6px;
+    border-left: 0;
+
+    overflow-x: auto;
+    scroll-snap-type: x proximity;
+  }
+
+  .villageIndex nav a {
+    margin-left: 0;
+
+    border-left: 0;
+    border-bottom: 2px solid transparent;
+    border-radius: 10px;
+
+    background: color-mix(
+      in srgb,
+      var(--brand-sky) 40%,
+      var(--paper)
+    );
+
+    scroll-snap-align: start;
+  }
+
+  .villageIndex nav a.villageIndexActive {
+    border-left: 0;
+    border-bottom-color: var(--brand-red);
+  }
+
+  .villageArticle .journeyTicket {
+    max-width: 100%;
+  }
+}
+
+
+/* ==================================================
+   09. RESPONSIVE — MOBILE
+   ================================================== */
+
+@media (max-width: 560px) {
+
+  .ovRow {
+    gap: 1rem;
+  }
+
+  .ovCard {
+    flex: 0 0 68vw;
+  }
+
+  .ovControls button {
+    width: 46px;
+    height: 46px;
+  }
+
+  .ovCard h3 {
+    font-size: 1.1rem;
+  }
+}
+
+
+/* ==================================================
+   10. REDUCED MOTION
+   ================================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+  .ovTrack,
+  .ovRow {
+    animation: none;
+  }
+
+  .ovCard,
+  .ovControls button,
+  .villageIndex nav a {
+    transition: none;
+  }
+
+  .ovCard:hover,
+  .ovControls button:active {
+    transform: none;
+  }
+}

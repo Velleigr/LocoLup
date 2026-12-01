@@ -1,0 +1,22 @@
+{
+  "page": "kham-pha",
+  "schemaVersion": 1,
+  "hero": {
+    "crumbSuffix": "Khám phá",
+    "headingLead": "Chúng mình gom những điểm đến",
+    "headingEm": "đáng ghé",
+    "headingTail": ", và những câu chuyện khiến chúng trở thành của riêng bạn.",
+    "tag": "ĐIỂM ĐẾN NỔI BẬT"
+  },
+  "empty": {
+    "heading": "{province} đang được cập nhật.",
+    "body": "Bạn có thể khám phá Phú Yên trước, hoặc quay lại bản đồ để chọn một miền khác.",
+    "cta": "Mở bản đồ"
+  },
+  "detail": {
+    "sourceLabel": "Nguồn tư liệu:",
+    "historicalNote": "Địa danh sử dụng tên gọi trước sáp nhập để thống nhất với bản đồ.",
+    "mapLinkText": "Đến tận nơi, nghe câu chuyện của riêng bạn.",
+    "ctaPrefix": "Đi"
+  }
+}

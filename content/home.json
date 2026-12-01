@@ -1,0 +1,392 @@
+{
+  "schemaVersion": 1,
+  "page": "home",
+  "loader": {
+    "ariaLabel": "Đang mở hành trình LÔ CỒ LÚP",
+    "skipLabel": "Bỏ qua",
+    "skipToContentLabel": "Bỏ qua đến nội dung",
+    "replayLabel": "Phát lại chuyển động",
+    "caption": "Lên đường khám phá thôi!",
+    "durationMs": 3000,
+    "image": {
+      "src": "/media/pic/elements/loadder.png",
+      "alt": "",
+      "width": 1672,
+      "height": 941
+    }
+  },
+  "header": {
+    "brandLabel": "LÔ CỒ LÚP - Trang chủ",
+    "logo": {
+      "src": "/media/icon/logo final_.png",
+      "alt": "",
+      "width": 1536,
+      "height": 1024
+    },
+    "navigationLabel": "Điều hướng chính",
+    "openMenuLabel": "Mở menu",
+    "closeMenuLabel": "Đóng menu",
+    "menuTitle": "Đi một vòng để gặp cảnh, người và chuyện của từng miền.",
+    "navigation": [
+      {
+        "label": "Khám phá",
+        "href": "/kham-pha"
+      },
+      {
+        "label": "Chuyện địa phương",
+        "href": "/chuyen-dia-phuong"
+      },
+      {
+        "label": "Bản đồ",
+        "href": "/ban-do"
+      },
+      {
+        "label": "Tài khoản",
+        "href": "/account"
+      }
+    ],
+    "action": {
+      "label": "Đăng nhập",
+      "href": "/auth"
+    }
+  },
+  "hero": {
+    "titleLead": "Trời ban kỳ cảnh,",
+    "titleEmphasis": "Đất khắc tên miền.",
+    "description": "Đi qua cảnh sắc để chạm vào ký ức, nghề thủ công và những con người làm nên căn tính của một miền.",
+    "action": {
+      "label": "Khám phá bản đồ",
+      "href": "/ban-do"
+    },
+    "scrollLabel": "Cuộn để khám phá",
+    "galleryLabel": "Thư viện vùng miền",
+    "previousLabel": "Câu chuyện trước",
+    "nextLabel": "Câu chuyện tiếp theo",
+    "basket": {
+      "src": "/media/pic/elements/cai_thung.png",
+      "alt": "Minh hoạ thúng đan bằng chất liệu sáp màu",
+      "width": 1536,
+      "height": 1024
+    },
+    "decorativeImages": [
+      {
+        "src": "/media/pic/elements/cai_thung.png",
+        "alt": "",
+        "width": 1536,
+        "height": 1024,
+        "className": "heroBasket",
+        "direction": "forward"
+      },
+      {
+        "src": "/media/pic/elements/thung_dan.png",
+        "alt": "",
+        "width": 1536,
+        "height": 1024,
+        "className": "heroWovenBasket",
+        "direction": "reverse"
+      },
+      {
+        "src": "/media/pic/elements/choi.png",
+        "alt": "",
+        "width": 1587,
+        "height": 2244,
+        "className": "heroBroom",
+        "direction": "reverse"
+      }
+    ],
+    "stories": [
+      {
+        "place": "PHÚ YÊN",
+        "title": "Đá kể chuyện của biển",
+        "note": "Một lát cắt cảnh quan để bắt đầu tìm hiểu vùng đất.",
+        "image": {
+          "src": "/media/pic/destinations/Phu_Yen_1.jpg",
+          "alt": "Cảnh quan Phú Yên",
+          "width": 700,
+          "height": 438
+        }
+      }
+    ]
+  },
+  "editorialJourney": {
+    "title": "Nhìn một miền qua những điều ở lại",
+    "ariaLabel": "Hành trình hình ảnh về con người và vùng đất",
+    "panels": [
+      {
+        "index": "01/",
+        "title": "KHÁT VỌNG NON SÔNG ",
+        "description": "Trên dải đất hình chữ S, mỗi miền quê lưu giữ ký ức riêng qua tên đất, cảnh sắc và nếp sống. Dẫu địa giới đổi thay, những tên gọi thân thương và câu chuyện quê nhà vẫn xứng đáng được gìn giữ. LÔ CỒ LÚP đưa những giá trị ấy vào mỗi hành trình, để người Việt thêm hiểu và yêu quê hương, và bạn bè quốc tế đến gần hơn với văn hóa và con người Việt Nam.",
+        "primaryImage": {
+          "src": "/media/pic/destinations/non_song_2b.jpg",
+          "alt": "Cảnh làm gạo ở miền Tây Nam Bộ",
+          "width": 549,
+          "height": 364
+        },
+        "secondaryImages": [
+          {
+            "src": "/media/pic/destinations/non_song.jpg",
+            "alt": "Ảnh miền sông nước miền Tây thu hoạch hoa sen",
+            "width": 612,
+            "height": 459
+          },
+          {
+            "src": "/media/pic/destinations/non_song_1.webp",
+            "alt": "Ảnh ngọn hải đăng trên vịnh Xuân Đài, Phú Yên",
+            "width": 1336,
+            "height": 980
+          }
+        ]
+      },
+      {
+        "index": "02/",
+        "title": "TIẾP NỐI DI SẢN",
+        "description": "Qua những lần đổi tên và điều chỉnh địa giới, nhiều tên đất xưa vẫn sống trong lời kể và ký ức của người dân. LÔ CỒ LÚP ghi lại những địa danh ấy bên cạnh tên gọi hiện hành, cùng hình ảnh quê hương, dấu tích lịch sử và chuyện làng nghề. Qua đó, du khách trong nước và bạn bè quốc tế có thể hiểu thêm về những vùng đất họ ghé thăm và những người đang gìn giữ bản sắc nơi ấy.",
+        "primaryImage": {
+          "src": "/media/pic/destinations/di_san.jpg",
+          "alt": "Cảnh phơi lưới bắt cá",
+          "width": 700,
+          "height": 438
+        },
+        "secondaryImages": [
+          {
+            "src": "/media/pic/destinations/di_san_1.jpg",
+            "alt": "Cánh thúng cá chuẩn bị đem bán",
+            "width": 638,
+            "height": 480
+          },
+          {
+            "src": "/media/pic/destinations/di_san_2.jpg",
+            "alt": "Cảnh làm nón lá",
+            "width": 300,
+            "height": 230
+          }
+        ]
+      },
+      {
+        "index": "03/",
+        "title": "ÂM VANG ĐẤT VIỆT",
+        "description": "LÔ CỒ LÚP tin rằng mỗi miền đất có một di sản riêng, được lưu dấu trong tên gọi, cảnh sắc và nếp sống qua nhiều thế hệ. Chúng tôi mong muốn gìn giữ những tên đất xưa và kể lại những câu chuyện bình dị của người địa phương. Qua mỗi hành trình, những ký ức ấy được sẻ chia và tiếp nối, để mỗi vùng đất vẫn có thể viết tiếp câu chuyện của mình.",
+        "primaryImage": {
+          "src": "/media/pic/destinations/dat_viet.jpg",
+          "alt": "Cảnh làm ruộng ở Việt Nam",
+          "width": 554,
+          "height": 361
+        },
+        "secondaryImages": [
+          {
+            "src": "/media/pic/destinations/dat_viet_1.jpg",
+            "alt": "Cảnh người dân đan lướt bắt cá",
+            "width": 516,
+            "height": 387
+          },
+          {
+            "src": "/media/pic/destinations/dat_viet_2.jpg",
+            "alt": "Cảnh người dân làng chài",
+            "width": 1536,
+            "height": 1024
+          }
+        ]
+      }
+    ]
+  },
+  "stackedStories": {
+    "title": "Những lớp chuyện làm nên một miền",
+    "ariaLabel": "Các câu chuyện địa phương được xếp lớp",
+    "stories": [
+      {
+        "title": "ĐẤT LƯU DANH",
+        "paragraphs": [
+          ""
+        ],
+        "image": {
+          "src": "/media/pic/destinations/dat_luu_danh1.jpg",
+          "alt": "Cảnh người dân làm gốm",
+          "width": 612,
+          "height": 459
+        },
+        "surface": "yellow",
+        "body": "Mỗi miền đất là một miền thương nhớ, nơi núi non gửi lời vào mây, biển trời ôm ấp những bờ cát và những miền quê lặng lẽ lưu giữ bao câu chuyện xưa.\n\n Cùng LÔ CỒ LÚP tìm về những địa danh thân thuộc, len qua những góc nhỏ còn nép mình ngoài bản đồ du lịch, để khám phá vẻ đẹp nguyên sơ và những dấu ấn làm nên hồn riêng của mỗi miền đất."
+      },
+      {
+        "title": "NGƯỜI GIỮ NGHỀ",
+        "paragraphs": [
+          "Đôi tay người thợ biến vật liệu quen thuộc thành đồ dùng gắn với đời sống. Kỹ thuật không đứng yên; nó thay đổi vừa đủ để tiếp tục sống.",
+          "Gặp một nghề là gặp cả nhịp lao động, vốn từ và cách một cộng đồng nhìn thế giới."
+        ],
+        "image": {
+          "src": "/media/pic/destinations/nguoi_giu_nghe.jpg",
+          "alt": "Người nông dân đang tách lúa",
+          "width": 1336,
+          "height": 980
+        },
+        "surface": "paper",
+        "body": "Qua đôi bàn tay tài hoa và tâm huyết của những người thợ, tinh hoa nghề xưa vẫn được tiếp nối qua bao thế hệ \n\nCùng khám phá làng nghề truyền thống, gặp gỡ nghệ nhân và lắng nghe những câu chuyện phía sau mỗi sản phẩm thủ công."
+      },
+      {
+        "title": "TRỜI KỂ CHUYỆN",
+        "paragraphs": [
+          "Một nơi chốn được hiểu sâu hơn khi người từng đi qua và người đang sống ở đó cùng góp lời.",
+          "Nội dung cộng đồng trên LÔ CỒ LÚP sẽ luôn phân biệt rõ chuyện mẫu, ghi chép cá nhân và thông tin đã được xác minh."
+        ],
+        "image": {
+          "src": "/media/pic/destinations/troi_ke_chuyen.jpg",
+          "alt": "Người dân làm muối",
+          "width": 300,
+          "height": 230
+        },
+        "surface": "sky",
+        "body": "Từ phong tục, lễ hội, tín ngưỡng đến những di sản và nét sinh hoạt đời thường, mỗi câu chuyện đều mở ra một góc nhìn về văn hóa bản địa. \n\nCùng lắng nghe những thanh âm xưa và cảm nhận hồn cốt riêng của từng miền đất."
+      }
+    ]
+  },
+  "manifesto": {
+    "title": "Đi không chỉ để đến.",
+    "description": "Một địa danh không chỉ là toạ độ. Đó còn là tiếng chợ sớm, đôi tay người thợ và những câu chuyện vẫn đang được kể.",
+    "action": {
+      "label": "Đọc chuyện địa phương",
+      "href": "#chuyen-dia-phuong"
+    },
+    "image": {
+      "src": "/media/pic/elements/choi.png",
+      "alt": "Minh hoạ chổi thủ công",
+      "width": 1587,
+      "height": 2244
+    }
+  },
+  "fieldStory": {
+    "title": "Gặp một miền đất qua người làm nên nó.",
+    "label": "Ký ức nằm trong đôi tay",
+    "description": "LÔ CỒ LÚP đặt nghề thủ công, sinh hoạt thường ngày và tiếng nói cộng đồng bên cạnh cảnh quan.",
+    "action": {
+      "label": "Theo dấu câu chuyện",
+      "href": "#chuyen-dia-phuong"
+    },
+    "image": {
+      "src": "/media/pic/communities/dan_thung_1.png",
+      "alt": "Người thợ làm việc giữa những chiếc thúng đan",
+      "width": 1336,
+      "height": 980
+    }
+  },
+  "community": {
+    "title": "Chuyện được gửi về từ dọc đường.",
+    "disclaimer": "Nội dung minh hoạ cho trải nghiệm cộng đồng, không phải lời chứng thực thực tế.",
+    "posts": []
+  },
+  "map": {
+    "titleLines": [
+      "Mở bản đồ.",
+      "Chọn một miền.",
+      "Đi sâu hơn."
+    ],
+    "description": "Bắt đầu bằng địa lý hôm nay, rồi mở lớp ký ức văn hoá để hiểu thêm tên đất, tên làng.",
+    "statusLabel": "Bản đồ đang được hoàn thiện",
+    "statusTitle": "Tính năng bản đồ sẽ được kết nối trong giai đoạn tiếp theo",
+    "stamp": [
+      "ATLAS",
+      "VIỆT NAM"
+    ],
+    "image": {
+      "src": "/media/maps/ban_do_mau.jpg",
+      "alt": "Bản đồ tham khảo",
+      "width": 1992,
+      "height": 1140
+    }
+  },
+  "footer": {
+    "brand": "LÔ CỒ LÚP",
+    "tagline": "Trời ban kỳ cảnh, Đất khắc tên miền.",
+    "backToTopLabel": "Về đầu trang",
+    "copyright": "© 2026 LÔ CỒ LÚP"
+  },
+  "artwork": {
+    "passages": [
+      {
+        "text": "HÀNG NGHÌN LÀNG NGHỀ DỆT NÊN BỨC TRANH BẢN SẮC VIỆT",
+        "heading": true
+      },
+      {
+        "text": "Từ bàn xoay gốm đến khung cửi và từng đường đan, người thợ gửi vào mỗi sản phẩm sự khéo léo và bí quyết nghề truyền qua nhiều thế hệ."
+      },
+      {
+        "text": "Tiếng trống hội, lời ca dân gian và nghi lễ cổ truyền vẫn vang vọng trong đời sống thường ngày, nhắc nhở mỗi người về những giá trị văn hoá đã được gìn giữ qua bao thế hệ."
+      },
+      {
+        "text": "Từ vị mặn của biển khơi, hương thơm đồng nội đến những món ăn mang công thức gia truyền, ẩm thực Việt lưu giữ dấu ấn riêng của từng miền quê."
+      }
+    ],
+    "images": [
+      {
+        "src": "/media/pic/destinations/da_dia_1.jpg",
+        "alt": "Gành Đá Đĩa",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "/media/pic/destinations/mui_dien_1.jpg",
+        "alt": "Mũi Điện",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "/media/pic/destinations/bai_xep.jpg",
+        "alt": "Bãi Xép",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "/media/pic/destinations/hon_yen.jpg",
+        "alt": "Hòn Yến",
+        "width": 1200,
+        "height": 900
+      }
+    ]
+  },
+  "moreTrail": {
+    "heading": "Và nhiều nữa…",
+    "wheel": {
+      "src": "/media/pic/elements/banh_xe.png",
+      "alt": "",
+      "width": 1200,
+      "height": 900
+    },
+    "photos": [
+      {
+        "src": "/media/pic/destinations/Phu_Yen_2.jpg",
+        "alt": "",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "/media/pic/destinations/Phu_Yen_3.jpg",
+        "alt": "",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "/media/pic/destinations/Phu_Yen_5.jpg",
+        "alt": "",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "/media/pic/destinations/Phu_Yen_doc.jpg",
+        "alt": "",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "/media/pic/destinations/Phu_Yen_doc_1.jpg",
+        "alt": "",
+        "width": 1200,
+        "height": 900
+      },
+      {
+        "src": "/media/pic/destinations/Phu_Yen_doc_2.jpg",
+        "alt": "",
+        "width": 1200,
+        "height": 900
+      }
+    ]
+  }
+}

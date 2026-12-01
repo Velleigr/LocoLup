@@ -1,0 +1,38 @@
+.premiumPage { position: relative; min-height: 100svh; background: var(--paper); color: var(--ink); }
+.premiumShell { width: min(1180px, calc(100% - 2.5rem)); margin-inline: auto; padding: 2rem 0 6rem; }
+.premiumBackLink { position: absolute; z-index: 130; top: calc(clamp(1rem, 2vw, 1.6rem) + 19px); left: calc(clamp(1rem, 2vw, 1.6rem) + 108px); color: var(--brand-blue); font: 700 .88rem/1.4 "Segoe UI", Arial, sans-serif; text-underline-offset: .3em; }
+.premiumHeading { max-width: 820px; margin: 6rem auto 4rem; text-align: center; }
+.premiumHeading h1 { margin: 0 0 1.25rem; color: var(--brand-red); font-family: var(--font-display), sans-serif; font-size: min(5.5rem, 8vw); font-weight: 400; line-height: .9; letter-spacing: -.03em; text-wrap: balance; }
+.premiumHeading p { max-width: 64ch; margin: 0 auto; font-family: "Segoe UI", Arial, sans-serif; font-size: 1rem; line-height: 1.65; }
+.premiumPlanGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); align-items: stretch; gap: 1rem; }
+.premiumPlan { display: flex; min-height: 470px; flex-direction: column; border: 1px solid color-mix(in srgb, var(--ink) 20%, transparent); border-radius: 14px; background: var(--paper); padding: 1.75rem; }
+.premiumPlanRecommended { border-color: var(--brand-blue); background: color-mix(in srgb, var(--brand-sky) 17%, white); box-shadow: 8px 18px 38px rgba(37,37,37,.12); transform: translateY(-10px); }
+.premiumPlanTopline { display: flex; min-height: 36px; align-items: center; justify-content: space-between; gap: 1rem; }
+.premiumPlanTopline h2 { margin: 0; font-family: "Segoe UI", Arial, sans-serif; font-size: 1.15rem; }
+.premiumPlanTopline > span { border-radius: 999px; background: var(--brand-blue); padding: .4rem .65rem; color: white; font: 700 .72rem/1 "Segoe UI", Arial, sans-serif; }
+.premiumDuration { margin: 2rem 0 .4rem; font: 600 1rem/1.2 "Segoe UI", Arial, sans-serif; }
+.premiumDuration strong { color: var(--brand-red); font-family: var(--font-display), sans-serif; font-size: 4.5rem; font-weight: 400; line-height: .75; }
+.premiumPrice { margin: 1.5rem 0 0; font-family: "Segoe UI", Arial, sans-serif; }
+.premiumPrice strong { font-size: 2rem; }
+.premiumPrice span { color: color-mix(in srgb, var(--ink) 68%, transparent); font-size: .82rem; }
+.premiumPlanDescription { min-height: 3.2em; margin: 1.25rem 0; font: 400 .94rem/1.6 "Segoe UI", Arial, sans-serif; }
+.premiumPlan ul { display: grid; gap: .65rem; margin: 0 0 2rem; padding: 0; list-style: none; font: 400 .88rem/1.5 "Segoe UI", Arial, sans-serif; }
+.premiumPlan li { position: relative; padding-left: 1.2rem; }
+.premiumPlan li::before { position: absolute; top: .55em; left: 0; width: 6px; height: 6px; border-radius: 50%; background: var(--brand-red); content: ""; }
+.premiumPlan button { width: 100%; min-height: 50px; margin-top: auto; border: 1px solid var(--brand-blue); border-radius: 999px; background: transparent; color: var(--brand-blue); font: 750 .9rem/1 "Segoe UI", Arial, sans-serif; cursor: pointer; transition: background-color 180ms ease, color 180ms ease, transform 180ms ease; }
+.premiumPlanRecommended button, .premiumPlan button:hover, .premiumPlan button:focus-visible { background: var(--brand-blue); color: white; }
+.premiumPlan button:hover { transform: translateY(-2px); }
+.premiumPlanStatus { min-height: 1.5em; margin: 1.75rem 0 0; color: var(--brand-red); font: 700 .9rem/1.5 "Segoe UI", Arial, sans-serif; text-align: center; }
+
+@media (max-width: 820px) {
+  .premiumShell { width: min(100% - 2rem, 620px); padding-top: 1.4rem; }
+  .premiumHeading { margin: 5rem auto 3rem; text-align: left; }
+  .premiumHeading h1 { font-size: 4rem; }
+  .premiumPlanGrid { grid-template-columns: 1fr; }
+  .premiumPlan { min-height: 420px; }
+  .premiumPlanRecommended { transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .premiumPlan button { transition-duration: .01ms; }
+}
