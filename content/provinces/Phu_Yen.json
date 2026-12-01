@@ -1,0 +1,561 @@
+{
+  "province": "Phú Yên",
+  "slug": "phu-yen",
+  "schemaVersion": 1,
+  "destinations": {
+    "thap-nghinh-phong": {
+      "name": "Tháp Nghinh Phong, Tuy Hòa",
+      "sections": [
+        {
+          "id": "gioi-thieu-so-luoc",
+          "title": "Giới thiệu sơ lược",
+          "body": "Tháp Nghinh Phong tọa lạc tại quảng trường Nghinh Phong, thành phố Tuy Hòa xưa. Đây là công trình kiến trúc đương đại mang tính biểu tượng của vùng đất Phú Yên, nơi giao thoa giữa văn hóa truyền thống và tư duy thiết kế hiện đại. Không chỉ là một địa điểm tham quan, tháp Nghinh Phong còn là hình ảnh đại diện cho tinh thần đoàn kết, niềm tự hào nguồn cội và vẻ đẹp của thành phố biển."
+        },
+        {
+          "id": "lich-su-va-dau-an",
+          "title": "Lịch sử và dấu ấn",
+          "body": "Tháp Nghinh Phong được khởi công vào năm 2019 và hoàn thành năm 2021; đến năm 2023, công trình nhận giải Cảnh quan đô thị châu Á và danh hiệu Công trình du lịch thành phố hàng đầu thế giới.\n\nLấy cảm hứng từ truyền thuyết Lạc Long Quân – Âu Cơ và công trình gợi nhắc về tinh thần gắn kết cộng đồng người Việt với mỗi bên có 50 khối đá, tượng trưng cho 100 người con chia nhau lên rừng, xuống biển. Các bức phù điêu giữa hai thân tháp kể về truyền thuyết và lịch sử dân tộc."
+        },
+        {
+          "id": "trai-nghiem-tai-cho",
+          "title": "Trải nghiệm tại chỗ",
+          "body": "Bạn có thể đi dạo trong quảng trường, ngắm biển Tuy Hòa, chụp ảnh với hai khối tháp và quan sát các chi tiết mô phỏng Gành Đá Đĩa.\n\nHãy thử đứng gần khe hở giữa hai tháp: khi có gió, luồng gió đi qua có thể tạo nên âm thanh tự nhiên. Buổi tối, khu vực tháp có hệ thống đèn trang trí, nhưng không nên mặc định sẽ có trình diễn ánh sáng vào ban đêm."
+        },
+        {
+          "id": "thoi-diem-ly-tuong",
+          "title": "Thời điểm lý tưởng",
+          "body": "- Trong ngày: Sáng sớm để ngắm bình minh, trời mát và dễ chụp ảnh khi ít người; hoặc cuối chiều để đi dạo và chụp ảnh với ánh sáng dịu.\n- Trong năm: Khoảng tháng 2–8 thường thuận tiện hơn cho chuyến đi ven biển. Nếu đi vào cuối năm, nên xem dự báo thời tiết vì Tuy Hòa có thể gặp mưa và gió mạnh."
+        },
+        {
+          "id": "luu-y-khi-ghe-tham",
+          "title": "Lưu ý khi ghé thăm",
+          "body": "- Mang nước, mũ và kem chống nắng nếu đi ban ngày.\n- Tránh đứng sát mép kè khi biển động hoặc gió mạnh.\n- Kiểm tra thông tin địa phương trước khi đi nếu muốn xem tháp lên đèn.\n- Không trèo lên các khối đá hoặc khu vực bị giới hạn, giữ vệ sinh quảng trường và không xả rác."
+        },
+        {
+          "id": "co-the-ban-chua-biet",
+          "title": "Có thể bạn chưa biết",
+          "body": "Tên “Nghinh Phong” có nghĩa là đón gió. Khe giữa hai khối tháp rộng khoảng 2 mét được thiết kế để đón gió biển; vì thế, âm thanh nghe ở đây thay đổi theo từng cơn gió.\n\nQuảng trường từng là bối cảnh quay MV Let’s Shine, ca khúc chính thức của SEA Games 31."
+        }
+      ]
+    },
+    "mui-dien": {
+      "name": "MŨI ĐIỆN",
+      "sections": [
+        {
+          "id": "gioi-thieu",
+          "title": "Giới thiệu",
+          "body": "Mũi Điện, còn gọi là Mũi Đại Lãnh, nằm ở phía Đông Nam vùng đất Phú Yên xưa. Đây là điểm đón bình minh đầu tiên ở cực Đông trên đất liền Việt Nam, nổi tiếng với cảnh bình minh tuyệt đẹp giữa biển trời. Nơi đây hội tụ ba vẻ đẹp: núi đá hùng vĩ, biển xanh rộng mở và ngọn hải đăng cổ kính đứng vững giữa gió khơi."
+        },
+        {
+          "id": "lich-su-va-dau-tich",
+          "title": "Lịch sử và dấu tích",
+          "body": "Ít ai biết rằng, phía sau vẻ đẹp hoang sơ của Mũi Điện là một câu chuyện lịch sử hàng trăm năm. Từ thời vua Minh Mạng, hình ảnh núi Đại Lãnh đã được ghi nhận trên Tuyên đỉnh – một trong Cửu Đỉnh đặt tại Hoàng thành Huế, cho thấy vùng đất này từng có vị trí đáng chú ý trong nhận thức địa lý của triều Nguyễn. Đến năm 1890, người Pháp xây dựng Hải đăng Đại Lãnh nhằm hỗ trợ định hướng cho tàu thuyền qua vùng biển này. Trải qua hơn một thế kỷ, ngọn hải đăng vẫn đứng đó như người lính biển thầm lặng, chứng kiến những chuyến tàu đi qua và những đổi thay của vùng duyên hải. Ngày nay, Mũi Điện không chỉ là một công trình hàng hải mang dấu ấn lịch sử mà còn trở thành biểu tượng cho vẻ đẹp kiêu hãnh, đầy sức sống của vùng đất Phú Yên."
+        },
+        {
+          "id": "trai-nghiem-tai-cho",
+          "title": "Trải nghiệm tại chỗ",
+          "body": "- Đón bình minh ở Mũi Rạng Đông. Nếu đi săn bình minh, bạn nên dành thời gian đi bộ từ cổng đến điểm ngắm biển. Trời quang thì có thể thấy mặt trời nhô lên ngay phía chân trời.\n- Đi bộ lên hải đăng. Trên đường lên, nhớ ngoái nhìn xuống Bãi Môn. Từ trên cao, bạn sẽ thấy rõ đường bờ cát cong giữa hai sườn núi.\n- Ghé Bãi Môn lúc xuống. Đi dọc bờ cát, bạn có thể thấy một con suối nước ngọt chảy ngang bãi rồi đổ ra biển."
+        },
+        {
+          "id": "thoi-diem-ly-tuong",
+          "title": "Thời điểm lý tưởng",
+          "body": "- Tháng 1 – tháng 8: thường thuận lợi hơn cho các hoạt động ngoài trời.\n- Khoảng 5:00 – 6:00 sáng: thích hợp để đón bình minh, tùy theo mùa và thời tiết.\n- Nên xuất phát sớm để có đủ thời gian di chuyển và leo lên hải đăng."
+        },
+        {
+          "id": "luu-y-khi-ghe-tham",
+          "title": "Lưu ý khi ghé thăm",
+          "body": "- Chuẩn bị giày thể thao hoặc giày có độ bám tốt vì đường lên hải đăng có nhiều đoạn dốc.\n- Mang theo nước uống, kem chống nắng và mũ.\n- Không đứng sát mép đá hoặc trèo qua khu vực có biển cảnh báo.\n- Kiểm tra thời tiết trước khi đi, đặc biệt trong mùa mưa bão.\n- Tôn trọng quy định tham quan và bảo vệ cảnh quan tự nhiên."
+        },
+        {
+          "id": "co-the-ban-chua-biet",
+          "title": "Có thể bạn chưa biết?",
+          "body": "- Núi Đại Lãnh từng được khắc lên Cửu Đỉnh ở Huế. Năm 1836, vua Minh Mạng cho đưa hình núi lên Tuyên đỉnh, một trong chín đỉnh đồng đặt trước Thế Miếu.\n- Mũi Điện nổi tiếng vì đón bình minh sớm. Còn nếu xét theo tọa độ địa lý, điểm cực Đông trên đất liền Việt Nam là Mũi Đôi ở Khánh Hòa.\n- Nhà thơ Trương Hòa Bình từng sáng tác bài Xuân về đất Phú trời Yên trong chuyến đến Mũi Điện – Vũng Rô đầu năm 2023, thể hiện tình cảm với cảnh sắc và chủ quyền biển đảo quê hương."
+        }
+      ]
+    },
+    "nui-nhan": {
+      "name": "NÚI NHẠN",
+      "alternateVersion": {
+        "introQuote": "“Chiều chiều lại nhớ chiều chiều,\n\nTrông về núi Nhạn mà yêu Tuy Hòa.”",
+        "sections": [
+          {
+            "id": "gioi-thieu",
+            "title": "Giới thiệu",
+            "body": "Nếu có dịp ghé Tuy Hòa, tôi thường khuyên du khách dành một buổi chiều để lên Núi Nhạn. Nằm ngay trung tâm thành phố, gần đường Bạch Đằng và sông Chùa, ngọn núi cao khoảng 60 m này là một trong những biểu tượng thân thuộc của Phú Yên. Trên đỉnh núi, Tháp Nhạn cổ kính nổi bật giữa nền trời. Từ đây, bạn có thể ngắm nhìn thành phố, những cây cầu bắc qua sông Đà Rằng và nhịp sống bình dị của người dân xứ Nẫu."
+          },
+          {
+            "id": "lich-su-va-dau-an",
+            "title": "Lịch sử và dấu ấn",
+            "body": "Tháp Nhạn là công trình kiến trúc Chăm Pa có niên đại khoảng cuối thế kỷ XI – đầu thế kỷ XII, gắn với tín ngưỡng thờ nữ thần Poh Inư Naga, được biết đến trong tín ngưỡng Việt với hình tượng Thiên Y A Na. Tháp cao khoảng 23,5 m, gồm ba phần: đế, thân và mái. Công trình gây ấn tượng với sắc gạch đỏ, các tầng mái thu nhỏ dần về phía đỉnh và hình tượng linga bằng đá. Một chi tiết thú vị là tháp chỉ có một cửa thật hướng đông, ba mặt còn lại là cửa giả được trang trí hoa văn. \n\nSau nhiều biến động lịch sử, tháp được trùng tu trong giai đoạn 1994-2000 và được xếp hạng di tích kiến trúc nghệ thuật quốc gia đặc biệt vào ngày 24/12/2018. Ngày nay, nơi đây còn gắn liền với Hội thơ Nguyên tiêu Phú Yên và Lễ hội Vía Bà Thiên Y A Na."
+          },
+          {
+            "id": "trai-nghiem-tai-cho",
+            "title": "Trải nghiệm tại chỗ",
+            "body": "Lên đến sân tháp, hãy thử đi một vòng để quan sát cửa thật, cửa giả và những hoa văn trên thân tháp. Sau đó, lùi ra xa một chút để ngắm trọn kiến trúc gạch cổ giữa nền trời. \n\nĐừng quên dành thời gian nhìn xuống thành phố. Phía xa là sông Đà Rằng với những cây cầu đường bộ và đường sắt bắc qua. Ngay dưới chân núi, dọc đường Bạch Đằng, là sông Chùa - nhánh sông thường được nhắc đến trong hình ảnh Núi Nhạn soi bóng."
+          },
+          {
+            "id": "thoi-diem-ly-tuong",
+            "title": "Thời điểm lý tưởng",
+            "body": "- 6:00 – 8:00: Không khí mát mẻ, thích hợp khám phá di tích.\n- 16:00 – 18:00: Thời điểm đẹp để ngắm hoàng hôn và thành phố từ trên cao.\n- Buổi tối: Ngắm Tháp Nhạn lung linh giữa phố biển.\n- Rằm tháng Giêng: Trải nghiệm không khí Hội thơ Nguyên tiêu."
+          },
+          {
+            "id": "luu-y-khi-ghe-tham",
+            "title": "Lưu ý khi ghé thăm",
+            "body": "- Mang giày thoải mái khi đi bộ lên núi.\n- Ăn mặc lịch sự khi tham quan khu vực thờ tự.\n- Không chạm, khắc hoặc làm hư hại kiến trúc cổ.\n- Giữ trật tự khi có hoạt động tín ngưỡng.\n- Mang nước uống nếu tham quan vào ngày nắng nóng."
+          },
+          {
+            "id": "doi-loi-tu-nguoi-xu-nau",
+            "title": "Đôi lời từ người xứ Nẫu",
+            "body": "Đến núi Nhạn, đừng chỉ chụp một bức ảnh rồi vội rời đi. Hãy dành chút thời gian ngắm dòng Đà Rằng, nhìn phố biển từ trên cao và lắng nghe những câu chuyện còn lưu lại trong từng viên gạch cổ. Bởi đôi khi, muốn hiểu một vùng đất, ta phải học cách lắng nghe chính vùng đất ấy."
+          }
+        ]
+      },
+      "sections": [
+        {
+          "id": "gioi-thieu-so-luoc",
+          "title": "Giới thiệu sơ lược",
+          "body": "Ở ngay trung tâm Tuy Hòa, gần đường Bạch Đằng và sông Chùa, có một ngọn núi thấp với tòa tháp gạch đỏ nổi bật trên cao. Núi Nhạn là tên ngọn núi, còn Tháp Nhạn là ngôi đền tháp Chăm nằm gần đỉnh. Chỉ một đoạn từ dưới phố lên sân tháp, bạn đã có thể nhìn xuống mái nhà, những cây cầu và dòng Đà Rằng mở ra phía biển."
+        },
+        {
+          "id": "lich-su-va-dau-an",
+          "title": "Lịch sử và dấu ấn",
+          "body": "Bia giới thiệu tại di tích ghi Tháp Nhạn có niên đại khoảng thế kỷ XI. Hồ sơ của Cục Di sản văn hóa xác định khoảng cuối thế kỷ XI đến đầu thế kỷ XII. Các dấu tích trên Núi Nhạn cho thấy nơi đây từng có một quần thể kiến trúc Champa lớn hơn. Ngôi tháp bạn thấy hôm nay là công trình còn lại của quần thể đó.\n\nTháp cao khoảng 23,5 m, mặt bằng vuông, mỗi cạnh chân tháp khoảng 10 m. Từ dưới nhìn lên, bạn có thể nhận ra ba phần đế, thân và mái. Gạch được xếp khít nhau, các tầng mái thu nhỏ dần và trên đỉnh có hình tượng linga bằng đá. Một chi tiết dễ bỏ qua là tháp trông như có cửa ở cả bốn phía. Cửa thật quay về hướng đông, còn ba mặt kia được tạo hình cửa giả và trang trí hoa văn.\n\nTháp từng bị pháo kích làm hư hại phần đỉnh và ba góc trong thời kỳ kháng chiến chống Pháp. Theo bia tại di tích, công trình được trùng tu, tôn tạo trong giai đoạn 1994–2000. Ngày 24/12/2018, Tháp Nhạn được xếp hạng di tích kiến trúc nghệ thuật quốc gia đặc biệt."
+        },
+        {
+          "id": "trai-nghiem-tai-cho",
+          "title": "Trải nghiệm tại chỗ",
+          "body": "Lên tới sân tháp, bạn cứ đứng trước cửa chính một lúc rồi đi vòng sang hai bên. Thử tìm xem cửa thật và cửa giả khác nhau thế nào, sau đó lùi ra xa để nhìn các tầng mái thu dần về phía đỉnh. Chi tiết này dễ thấy hơn khi bạn đổi góc nhìn thay vì chỉ đứng chụp chính diện.\n\nSau khi xem tháp, dành vài phút nhìn xuống phía sông. Từ trên cao, bạn có thể thấy cầu đường sắt và cầu đường bộ qua sông Đà Rằng. Còn nếu đi ngang đường Bạch Đằng lúc xuống núi, hãy nhìn ngược lên để thấy dáng tháp gạch từ phía sông Chùa."
+        },
+        {
+          "id": "thoi-diem-ly-tuong",
+          "title": "Thời điểm lý tưởng",
+          "body": "Cuối chiều hợp để đi bộ lên núi, xem tháp và ngắm phố khi nắng đã dịu. Nếu muốn ghé đúng một dịp sinh hoạt văn hóa địa phương, hãy xem lịch Hội thơ Nguyên tiêu vào dịp rằm tháng Giêng. Ngoài ra, Núi Nhạn còn có lễ vía Bà Thiên Y A Na, thường diễn ra từ 20–23 tháng Ba âm lịch."
+        },
+        {
+          "id": "luu-y-khi-ghe-tham",
+          "title": "Lưu ý khi ghé thăm",
+          "body": "- Mang giày dễ đi vì đường lên có đoạn dốc, nhất là nếu vừa mưa.\n- Đi theo lối tham quan, tránh trèo lên bệ tháp hoặc chạm vào các chi tiết gạch cổ.\n- Mặc trang phục lịch sự và nói nhỏ nếu có người đang dâng lễ.\n- Nếu đi dịp hội thơ hoặc lễ vía Bà, xem lịch cụ thể của năm đó trước khi ghé."
+        },
+        {
+          "id": "doi-loi-tu-xu-nau",
+          "title": "Đôi lời từ xứ Nẫu",
+          "body": "Đứng trên Núi Nhạn, nếu ai chỉ xuống dưới rồi nói “đó là sông Chùa”, họ đang nói đến nhánh sông chạy ngay sát chân núi, dọc đường Bạch Đằng. Còn dòng lớn hơn mà bạn thấy những cây cầu bắc qua là sông Đà Rằng. Bởi vậy, khi nghe người Tuy Hòa nói Núi Nhạn soi bóng xuống sông Chùa, bạn có thể tìm đúng khúc sông ấy ngay dưới chân mình.\n\nCòn tên Núi Nhạn có một cách giải thích dân gian khá thú vị. Theo một ghi chép địa phương, chỗ giao giữa Quốc lộ 1A và sông Chùa được ví như đầu chim, phần đất thon lại là cổ, rồi địa hình mở rộng về phía đường Tản Đà như đôi cánh. Lần tới đi ngang chân núi, thử nhìn theo hướng đó xem bạn có hình dung ra dáng chim nhạn mà người xưa kể không."
+        }
+      ]
+    },
+    "ganh-da-dia": {
+      "name": "Gành Đá Đĩa, Phú Yên",
+      "sections": [
+        {
+          "id": "gioi-thieu-so-luoc",
+          "title": "Giới thiệu sơ lược",
+          "body": "Từ Tuy Hòa đi về phía bắc, bạn sẽ đến Gành Đá Đĩa, một gành đá ven biển nay thuộc xã Tuy An Đông, tỉnh Đắk Lắk. Từ trên cao nhìn xuống, các mặt đá nhiều cạnh ghép sát nhau như tổ ong. Nhìn ngang, chúng lại giống những chồng đĩa xếp nghiêng về phía biển. Dáng đá đó cũng gợi nên cái tên Gành Đá Đĩa."
+        },
+        {
+          "id": "lich-su-va-dau-an",
+          "title": "Lịch sử và dấu ấn",
+          "body": "Gành Đá Đĩa hình thành từ những dòng dung nham núi lửa từng chảy qua vùng Tuy An hàng triệu năm trước. Khi nguội và đông cứng, khối dung nham co lại. Các vết nứt lan dần trong khối đá, chia nó thành những cột bazan có mặt cắt nhiều cạnh. Vì vậy, khi nhìn từ trên xuống, bạn thấy những mặt đá ghép sát nhau như tổ ong. Nhìn ngang, các đường nứt cắt ngang thân cột lại khiến đá trông như từng chiếc đĩa xếp chồng. dsvh.gov.vn\n\nHai mũi đá nhô ra biển cũng có dáng khác nhau. Mũi phía bắc nổi bật với những cột đá nghiêng, có đoạn trông như uốn cong. Mũi phía nam có nhiều cột đứng thẳng, cao thấp xen nhau thành từng bậc. Một phần đá bazan còn nằm dưới mặt nước, nên những gì bạn thấy từ bờ chỉ là phần nổi của gành.\n\nNăm 1997, gành được công nhận là thắng cảnh cấp quốc gia. Đến năm 2020, nơi đây được xếp hạng di tích quốc gia đặc biệt. Trong các quyết định xếp hạng, tên được ghi là Ghềnh Đá Đĩa. Còn khi hỏi đường, bạn có thể nghe bà con gọi bằng cái tên quen miệng hơn là gành Đá Dĩa."
+        },
+        {
+          "id": "trai-nghiem-tai-cho",
+          "title": "Trải nghiệm tại chỗ",
+          "body": "Lúc mới tới, bạn cứ dừng ở điểm nhìn cao trước để thấy trọn hai mũi đá và bờ biển. Sau đó, men theo lối tham quan xuống gần gành để nhìn rõ từng mặt đá. Nếu thích chụp ảnh, thử lấy một góc từ trên xuống để thấy các mặt đá ghép khít, rồi đổi sang góc ngang để thấy từng lớp đá xếp chồng.\n\nNếu còn thời gian, bạn có thể ghé thêm Gành Đèn trong cùng chuyến. Ở đó có ngọn hải đăng đỏ trắng nằm giữa bãi đá ven biển, một góc khác để ngắm bờ biển Tuy An."
+        },
+        {
+          "id": "thoi-diem-ly-tuong",
+          "title": "Thời điểm lý tưởng",
+          "body": "Sáng sớm hợp để đi dạo khi trời còn mát. Cuối chiều thì nắng dịu hơn, dễ chụp rõ các đường nét trên mặt đá. Nếu đang chọn tháng đi, khoảng tháng 3–8 thường thuận tiện cho chuyến tham quan ven biển Phú Yên. Trước khi đi, bạn nên xem dự báo mưa và sóng biển, vì trải nghiệm ở gành phụ thuộc khá nhiều vào điều kiện trong ngày."
+        },
+        {
+          "id": "luu-y-khi-ghe-tham",
+          "title": "Lưu ý khi ghé thăm",
+          "body": "- Mang giày hoặc dép có độ bám vì mặt đá gồ ghề và dễ trơn khi ướt.\n- Đi theo lối tham quan. Tránh đứng trên mỏm đá sát mép nước, nhất là khi sóng lớn.\n- Mang nước, mũ và kem chống nắng nếu đi ban ngày.\n- Giữ nguyên cảnh quan, không lấy đá, khắc chữ hay để lại rác."
+        },
+        {
+          "id": "doi-loi-tu-xu-nau",
+          "title": "Đôi lời từ xứ Nẫu",
+          "body": "Ngắm gành xong, nếu có dịp trò chuyện với bà con thôn Phú Hạnh, bạn thử hỏi về đồi Cổ Thạch. Trên đồi còn có một ngôi nhà đá, một giếng đá cổ và những đoạn tường nằm rải rác dưới tán duối. Điều dễ bỏ qua nhất nằm ngay ở khe giữa các viên đá. Theo trưởng thôn, kỹ thuật xếp đá truyền thống ở Phú Hạnh không dùng vữa hay chất kết dính. Người xếp lựa viên vừa chỗ, kê sao cho chúng tự giữ nhau bằng sức nặng và thế cân bằng. Vậy mà có công trình đã đứng hơn trăm năm.\n\nNgoài gành, nhìn khe đá để hiểu dung nham nguội và nứt ra sao. Vào làng, cũng nhìn khe đá ấy, bạn lại thấy cái khéo của người Phú Hạnh khi dựng được cả một bức tường chỉ bằng cách chọn và đặt từng viên."
+        }
+      ]
+    },
+    "nha-tho-mang-lang": {
+      "name": "Nhà thờ Mằng Lăng, Phú Yên",
+      "sections": [
+        {
+          "id": "gioi-thieu-so-luoc",
+          "title": "Giới thiệu sơ lược",
+          "body": "Về vùng Tuy An, men theo dòng sông Cái, bạn sẽ gặp một nhà thờ màu xám với hai tháp chuông vuông đứng hai bên mặt tiền. Đó là Nhà thờ Mằng Lăng, nay thuộc xã Tuy An Đông, tỉnh Đắk Lắk. Ngôi thánh đường đã hơn một thế kỷ tuổi. Trong cùng khuôn viên còn có nơi tưởng niệm Chân phước Anrê Phú Yên và khu trưng bày giúp bạn thấy chữ Quốc ngữ thời đầu trông như thế nào."
+        },
+        {
+          "id": "lich-su-va-dau-an",
+          "title": "Lịch sử và dấu ấn",
+          "body": "Nhà thờ được khởi công năm 1892 bởi linh mục người Pháp Joseph de La Cassagne, thường được gọi là Cố Xuân, vị chánh xứ đầu tiên của giáo xứ Mằng Lăng. Nhà thờ mang phong cách Gothic, dễ nhận ra qua những vòm cửa nhọn, hai tháp chuông đối xứng và cây thánh giá ở giữa. Đến gần hơn, bạn có thể thấy các hoa văn mang nét Việt trên những cánh cửa gỗ.\n\nKhuôn viên nhà thờ có khu tưởng niệm Anrê Phú Yên, một giáo lý viên Công giáo thời kỳ đầu ở Đàng Trong. Tại khu trưng bày, bạn có thể xem bản in lại của Phép giảng tám ngày, sách giáo lý của linh mục Alexandre de Rhodes, xuất bản tại Roma năm 1651. Mốc 1651 là năm in sách, còn 1892 là năm khởi công nhà thờ. Hai mốc cách nhau hơn hai thế kỷ, cùng được nhắc đến khi ghé Mằng Lăng."
+        },
+        {
+          "id": "trai-nghiem-tai-cho",
+          "title": "Trải nghiệm tại chỗ",
+          "body": "Bạn cứ bắt đầu từ sân trước để nhìn trọn hai tháp chuông, rồi tới gần cửa gỗ xem hoa văn. Nếu thánh đường mở cửa, thử nhìn lên phần trần. Những vòm nhọn vẫn hiện rõ giữa các hàng cột, còn trần phía trên lại phẳng. Theo ghi chép về nhà thờ, bão năm 1924 làm hư hại mái vòm nguyên bản, nên phần trần về sau được làm lại bằng gỗ.\n\nXem xong thánh đường, bạn có thể hỏi lối tới không gian trưng bày trong lòng một gò đồi ở khuôn viên. Đây là nơi đặt tượng Anrê Phú Yên và giới thiệu Phép giảng tám ngày. Nếu xem được các trang sách, thử đọc vài dòng và để ý cách viết, cách đặt dấu của chữ Quốc ngữ thế kỷ XVII."
+        },
+        {
+          "id": "thoi-diem-ly-tuong",
+          "title": "Thời điểm lý tưởng",
+          "body": "Buổi sáng hoặc cuối chiều dễ chịu hơn nếu bạn muốn đi một vòng quanh sân và chụp mặt tiền. Nếu muốn vào bên trong thánh đường hoặc xem khu trưng bày, nên hỏi giáo xứ trước về giờ đón khách và giờ lễ để chọn thời điểm phù hợp."
+        },
+        {
+          "id": "luu-y-khi-ghe-tham",
+          "title": "Lưu ý khi ghé thăm",
+          "body": "- Mặc trang phục lịch sự và giữ yên lặng, nhất là khi đang có thánh lễ.\n- Hỏi trước khi chụp ảnh bên trong thánh đường hoặc khu trưng bày.\n- Chú ý bậc cấp và lối xuống khu trưng bày, nhất là khi nền ướt."
+        },
+        {
+          "id": "doi-loi-tu-xu-nau",
+          "title": "Đôi lời từ xứ Nẫu",
+          "body": "Muốn biết tên Mằng Lăng từ đâu mà có, thử hỏi chuyện chiếc bàn tròn ở nhà xứ. Theo lời các bậc cao niên, vùng đất này xưa có nhiều cây mằng lăng. Khi dựng nhà thờ, một thân cây lớn được tận dụng làm bốn chiếc bàn tròn. Một chiếc được ghi nhận còn lưu ở nhà xứ, mặt bàn rộng khoảng 1,5 m. Nếu có dịp trò chuyện với người trông coi, bạn thử hỏi về chiếc bàn ấy. Cái tên trên cổng nhà thờ cũng là tên loài cây từng mọc ngay trên vùng đất bạn đang đứng."
+        }
+      ]
+    },
+    "bai-xep": {
+      "name": "Bãi Xép – Gành Ông, Phú Yên",
+      "visitNotice": "Tình trạng tham quan: Khu du lịch Bãi Xép tạm ngừng đón khách từ 30/9/2024 để triển khai dự án. Tính đến 29/11/2026, chưa tìm thấy thông báo chính thức xác nhận khu du lịch đã mở cửa trở lại. Nếu định ghé, bạn nên hỏi đơn vị quản lý trước khi đi.",
+      "sections": [
+        {
+          "id": "gioi-thieu-so-luoc",
+          "title": "Giới thiệu sơ lược",
+          "body": "Từ Tuy Hòa đi về phía bắc khoảng 13–15 km, bạn sẽ đến vùng biển Bãi Xép, trước thuộc xã An Chấn, nay thuộc xã Tuy An Nam, tỉnh Đắk Lắk. Bãi cát nằm giữa hai mũi đá nhô ra biển: Gành Ông ở phía bắc và Gành Bà ở phía nam. Triền cỏ trên Gành Ông là góc quen thuộc với những ai từng xem phim Tôi thấy hoa vàng trên cỏ xanh."
+        },
+        {
+          "id": "lich-su-va-dau-an",
+          "title": "Lịch sử và dấu ấn",
+          "body": "Cảnh quan Bãi Xép có hai lớp dễ nhận ra khi nhìn từ trên cao: dải cát sáng ở giữa và các gờ đá sẫm ở hai đầu. Đá ở đây là bazan, có nhiều lỗ rỗng và khe nứt, lộ ra thành gờ và vách ven bờ. Nếu đã ghé Gành Đá Đĩa, bạn có thể để ý sự khác nhau: ở đó bazan nổi bật thành những cột xếp khít, còn ở Bãi Xép, đá tạo thành các mảng gồ ghề bao lấy bãi cát.\n\nDấu mốc khiến Bãi Xép được nhiều người biết đến là bộ phim Tôi thấy hoa vàng trên cỏ xanh, ra mắt năm 2015. Những cảnh quay trên triền cỏ Gành Ông khiến hình ảnh đồi cỏ sát biển gắn với cách nhiều du khách nhớ về Phú Yên. Năm 2024, khu tham quan tạm dừng hoạt động để triển khai dự án du lịch biển Bãi Xép."
+        },
+        {
+          "id": "trai-nghiem-tai-cho",
+          "title": "Trải nghiệm tại chỗ",
+          "body": "Khi khu tham quan đón khách trở lại, có hai góc đáng dành thời gian. Ở dưới bãi, nhìn dọc theo bờ cát để thấy hai gành đá ôm lấy bãi biển. Từ triền Gành Ông, nhìn ngược xuống để thấy bãi cát, các gờ đá đen và mặt biển trong cùng một khung hình. Đó cũng là góc dễ hình dung vì sao đoàn phim chọn triền cỏ này làm bối cảnh."
+        },
+        {
+          "id": "thoi-diem-ly-tuong",
+          "title": "Thời điểm lý tưởng",
+          "body": "Nếu đã xác nhận có thể vào tham quan, sáng sớm là lúc dễ chịu để ngắm biển và đi bộ. Cuối chiều hợp để chụp triền cỏ khi nắng dịu. Trước khi đi, nên xem cả dự báo mưa lẫn tình trạng sóng, vì lối ven đá dễ trơn khi ướt."
+        },
+        {
+          "id": "luu-y-khi-ghe-tham",
+          "title": "Lưu ý khi ghé thăm",
+          "body": "- Xác nhận tình trạng mở cửa trước khi chạy từ Tuy Hòa ra. Ảnh mới trên mạng có thể được chụp ở khu vực lân cận.\n- Không đi vòng qua rào chắn hoặc tự vào khu vực thi công.\n- Nếu được vào tham quan, mang giày có độ bám và giữ khoảng cách với mép gành khi có gió mạnh hoặc sóng lớn."
+        },
+        {
+          "id": "doi-loi-tu-xu-nau",
+          "title": "Đôi lời từ xứ Nẫu",
+          "body": "Nhắc Bãi Xép, nhiều người nhớ đồi cỏ trên phim. Nếu muốn nghe một chuyện của làng biển vùng An Chấn, bạn thử hỏi về lăng Mỹ Quang và tục thờ cá Ông. Ở đây, “cá Ông” là cách ngư dân gọi cá voi. Lăng là nơi bà con thờ phụng và gìn giữ những nghi lễ gắn với nghề đi biển. Cùng một vùng bờ biển, trên Gành Ông bạn thấy khung cảnh từng lên phim, còn câu chuyện ở lăng Mỹ Quang giúp bạn hiểu thêm biển có ý nghĩa thế nào với những người sống bằng nghề đánh cá."
+        }
+      ]
+    },
+    "hon-yen": {
+      "name": "Hòn Yến",
+      "sections": [
+        {
+          "id": "gioi-thieu-so-luoc",
+          "title": "Giới thiệu sơ lược",
+          "body": "Cách trung tâm Tuy Hòa cũ khoảng 20 km về phía đông bắc, Hòn Yến nằm gần làng chài Nhơn Hội, nay thuộc xã Ô Loan, tỉnh Đắk Lắk. Nơi đây nổi bật với những mỏm đá bazan vươn lên giữa biển và hệ sinh thái rạn san hô gần bờ. Khi thủy triều rút, những thảm san hô nhiều hình dáng, màu sắc dần lộ ra, tạo nên khung cảnh đặc biệt như một khu vườn giữa biển."
+        },
+        {
+          "id": "lich-su-va-dau-an",
+          "title": "Lịch sử và dấu ấn",
+          "body": "Hòn Yến được đặt tên theo loài chim yến từng về đây làm tổ trên các vách đá. Quần thể danh thắng gồm Hòn Yến, Hòn Đụn cùng những bãi đá và rạn san hô ven bờ. \n\nVề địa chất, khu vực này hình thành từ hoạt động phun trào núi lửa cách đây khoảng 10 triệu năm. Những dòng dung nham khi gặp nước biển lạnh đã đông cứng, nứt gãy thành các khối đá bazan hình lục giác và hình trụ. Đặc biệt, hệ sinh thái rạn san hô tại đây phân bố trên diện tích khoảng 12,71 ha với 17 loài san hô cứng. Năm 2018, quần thể Hòn Yến được công nhận là danh lam thắng cảnh cấp quốc gia."
+        },
+        {
+          "id": "trai-nghiem-tai-cho",
+          "title": "Trải nghiệm tại chỗ",
+          "body": "Bạn có thể đi dạo trên đường kè ven biển Nhơn Hội, ngắm Hòn Yến và Hòn Đụn từ bờ. Khi thủy triều rút, hãy quan sát những rạn san hô nhiều màu sắc hiện ra dưới làn nước trong. Đây cũng là thời điểm thích hợp để ghi lại những bức ảnh đặc trưng của vùng biển này, nhưng hãy chọn vị trí đứng an toàn, tránh giẫm lên san hô. \n\nNếu có thời gian, bạn có thể ghé Lăng Ông Nam Hải, nơi ngư dân địa phương thờ Cá Ông và tổ chức Lễ hội Cầu ngư hằng năm. Đây cũng là dịp để tìm hiểu thêm về tín ngưỡng và đời sống của cư dân vùng biển Nhơn Hội."
+        },
+        {
+          "id": "thoi-diem-ly-tuong",
+          "title": "Thời điểm lý tưởng",
+          "body": "- Tháng 3-8: Thường thuận lợi cho các hoạt động tham quan ven biển nhờ thời tiết nắng đẹp.\n- Ngày đầu tháng và rằm âm lịch: Thường có những đợt thủy triều rút sâu, giúp du khách quan sát rạn san hô rõ hơn.\n- Sáng sớm hoặc cuối chiều: Thời tiết dễ chịu, ánh sáng đẹp để ngắm cảnh và chụp ảnh."
+        },
+        {
+          "id": "luu-y-khi-ghe-tham",
+          "title": "Lưu ý khi ghé thăm",
+          "body": "- Mang giày hoặc dép có độ bám tốt vì đá ven biển có thể trơn khi ướt.\n- Tuyệt đối không giẫm đạp, bẻ hoặc mang san hô về làm quà.\n- Không bắt hoặc làm xáo trộn các sinh vật biển trong khu vực.\n- Không xả rác, giữ vệ sinh bờ biển và khu vực làng chài.\n- Chú ý mực nước thủy triều, tránh ở lại các bãi đá khi nước bắt đầu dâng."
+        },
+        {
+          "id": "doi-loi-tu-xu-nau",
+          "title": "Đôi lời từ xứ Nẫu",
+          "body": "Đến Hòn Yến, đừng chỉ mải ngắm những rạn san hô mà quên nhìn về phía làng chài Nhơn Hội. Những chiếc thuyền, đường kè ven biển và Lăng Ông Nam Hải đều kể những câu chuyện riêng về cuộc sống gắn liền với biển của người dân nơi đây.\n\nBởi Hòn Yến không chỉ đẹp bởi những gì thiên nhiên ban tặng, mà còn bởi những con người ngày ngày sống cùng biển, gìn giữ nghề và bảo vệ vùng biển quê hương."
+        }
+      ]
+    }
+  },
+  "craftVillages": {
+    "lang-det-chieu-coi-phu-tan": {
+      "name": "Làng dệt chiếu cói Phú Tân, Phú Yên",
+      "sections": [
+        {
+          "id": "cau-chuyen-mo-dau",
+          "title": "Câu chuyện mở đầu",
+          "body": "Nếu ghé Phú Tân vào một buổi sáng có nắng, bạn có thể bắt gặp những bó cói xanh, đỏ, vàng được hong ngoài sân. Cứ hỏi người trong làng “Đây là cói hả cô?”, có khi bạn sẽ nghe họ gọi bằng một cái tên khác: lác. Những sợi đang phơi trước mặt bạn rồi sẽ được đưa qua khung dệt, từng sợi một, để làm thành tấm chiếu.\n\nCó một chuyện đáng hỏi ngay từ đầu: Vì sao cói đã phơi nắng rồi mà người thợ còn đem ra phơi sương? Ông Nguyễn Anh Quân, Chủ tịch Hợp tác xã chiếu cói An Cư, giải thích rằng khi cần lên màu đẹp, người làm có thể hong thêm hai đêm sương để sợi cói nở ra và hút màu tốt hơn. Nhìn một tấm chiếu đã dệt xong, khó đoán rằng màu trên đó còn phụ thuộc vào cách người thợ canh cả nắng lẫn sương."
+        },
+        {
+          "id": "nguon-goc-lang-nghe",
+          "title": "Nguồn gốc làng nghề",
+          "body": "Phú Tân nằm bên đầm Ô Loan, trước thuộc xã An Cư, huyện Tuy An, tỉnh Phú Yên, nay thuộc xã Ô Loan, tỉnh Đắk Lắk. Nghề dệt chiếu ở đây đã tồn tại hơn 100 năm và được tỉnh Phú Yên công nhận làng nghề vào năm 2013. Những tư liệu hiện có ghi nhận nghề được truyền qua nhiều thế hệ, nhưng chưa xác định rõ ai là người đầu tiên đưa nghề về làng.\n\nĐiều giúp nghề bén rễ ở Phú Tân là bà con trồng được cói ngay quanh làng. Cây lác từ ruộng được cắt, đưa về sân chẻ và phơi, rồi mới tới khung dệt trong nhà. Chiếu làm ra phục vụ sinh hoạt hằng ngày, sau đó được bán rộng hơn ở Nam Trung Bộ và Tây Nguyên. Đi từ ruộng cói vào xóm, bạn có thể hình dung gần như trọn đường đi của một tấm chiếu trước khi nó rời làng."
+        },
+        {
+          "id": "quy-trinh-thu-cong",
+          "title": "Quy trình thủ công",
+          "body": "1. Cắt cói và đưa về làng. Bà con thường cắt cói từ rất sớm. Có nơi gom các bó cói lại thành bè để tiện vận chuyển đường thủy.\n2. Chẻ và phơi. Thân cói được chẻ dọc rồi trải ra phơi. Theo ông Nguyễn Anh Quân, khoảng 50 kg cói tươi chỉ còn 7 kg cói khô sau khi sơ chế và phơi. Con số này giúp bạn hình dung vì sao một sân đầy cói tươi cuối cùng chỉ còn vài bó nhẹ.\n3. Nhuộm màu. Những sợi dùng để tạo hoa văn được nhuộm và hong lại. Theo lời ông Quân, trước đây bà con từng dùng màu chiết từ cây. Hiện nay, màu công nghiệp cũng được sử dụng để đáp ứng nhu cầu sản xuất.\n4. Dệt trên khung. Với khung dệt tay, một người đưa sợi cói qua hàng dây đã căng, người kia dập go, tức dùng bộ phận trên khung ép sợi mới sát vào hàng trước. Hai người phải giữ nhịp đều. Muốn lên hoa văn, họ còn phải đưa đúng màu vào đúng hàng.\n5. Hoàn thiện mép chiếu. Khi dệt đủ chiều dài, người thợ xỏ mép hoặc may viền để cố định các đầu sợi. Nhìn một tấm chiếu đã xong, bạn có thể để ý mặt chiếu có phẳng không, sợi có khít không và đường viền có đều tay không."
+        },
+        {
+          "id": "nguoi-giu-nghe",
+          "title": "Người giữ nghề",
+          "body": "Trong một ghi nhận năm 2026, bà Bùi Thị Gió đã 85 tuổi và có khoảng 75 năm làm chiếu. Hồi nhỏ, bà theo cha ra đồng. Cha cắt, bà nhặt cói rồi mang về phơi. Khi lớn tuổi, bà vẫn ngồi khung và hướng dẫn khách thử dệt. Câu chuyện của bà cho thấy nghề được học qua nhiều việc nhỏ, từ phụ ngoài ruộng đến khi đủ quen tay để tự ngồi dệt.\n\nỞ quy mô cả làng, một ghi nhận công bố năm 2025 nêu 219 hộ tham gia sản xuất với hơn 550 lao động. Đó là số liệu tại thời điểm ghi nhận, gồm người tham gia sản xuất nói chung. Trong làng hiện có cả dệt tay lẫn dệt máy."
+        },
+        {
+          "id": "doi-song-quanh-nghe",
+          "title": "Đời sống quanh nghề",
+          "body": "Ở Phú Tân, sân nhà cũng là chỗ làm nghề. Có nhà phơi cói ngoài sân, có người chẻ và phân sợi, có người ngồi dệt. Người lớn tuổi có thể đảm nhận việc nhẹ hơn, còn con cháu phụ gom cói hoặc cuộn sợi. Bà Gió kể rằng ngày nắng, gia đình bà tranh thủ cắt và phơi cói để dành dệt trong mùa mưa. Vì vậy, thứ bạn thấy ở làng sẽ tùy ngày: có hôm sân đầy bó cói đang hong, có hôm công việc tập trung bên khung dệt trong nhà."
+        },
+        {
+          "id": "trai-nghiem-cho-khach",
+          "title": "Trải nghiệm cho khách",
+          "body": "Nếu chỉ có một buổi, hãy xin ngồi cạnh một khung dệt tay. Nhìn hai người phối hợp vài lượt, rồi hỏi xem bạn có thể thử đưa một sợi cói hoặc dập go dưới sự hướng dẫn không. Sau đó, thử đặt một sợi cói khô cạnh tấm chiếu thành phẩm. Bạn sẽ dễ hiểu hơn vì sao việc giữ nhịp và ép sợi đều tay lại quan trọng. Làng đã có hoạt động đón khách xem và thử dệt, nhưng nên hẹn trước để biết hôm đó hộ nào có thể tiếp khách.\n\nNếu muốn hiểu nghề từ đầu, hãy hỏi hợp tác xã về ruộng cói và công đoạn chẻ, phơi. Thu hoạch hay xem bà con kết bè chở cói phụ thuộc vào lịch làm việc thực tế. Lúc mua quà, bạn có thể hỏi món này được dệt tay, dệt máy hay đan riêng. Ngoài chiếu, người trong làng còn làm giỏ, túi, quạt và thảm cói."
+        },
+        {
+          "id": "gin-giu-va-tuong-lai",
+          "title": "Gìn giữ và tương lai",
+          "body": "Việc gìn giữ nghề ở Phú Tân gắn với một câu hỏi rất thực tế: người thợ có thể sống được bằng nghề không? Dệt tay tốn nhiều công, trong khi thu nhập thấp khiến việc tìm người nối nghề khó hơn. Hợp tác xã đang thử tạo thêm nguồn thu bằng sản phẩm cói nhỏ và hoạt động trải nghiệm. Dệt máy giúp một số hộ tăng sản lượng, còn những buổi xem và thử dệt tay tạo dịp để người thợ truyền lại cách giữ nhịp khung, chọn sợi và lên hoa văn."
+        },
+        {
+          "id": "ghi-chu-cho-hanh-trinh",
+          "title": "Ghi chú cho hành trình",
+          "body": "- Tìm đường: Từ Tuy Hòa đi về phía bắc khoảng 30 km, hướng đầm Ô Loan. Tìm “Làng nghề dệt chiếu cói Phú Tân” hoặc “Hợp tác xã chiếu cói An Cư”. An Cư là tên xã cũ và vẫn xuất hiện trong tên hợp tác xã.\n- Phương tiện: Có thể đi xe máy hoặc ô tô. Phần cần xác nhận trước là đoạn đường làng cuối cùng, vì nơi bạn đến có thể là nhà của một hộ dệt. Nếu đi theo nhóm, xin điểm ghim và hỏi chỗ đỗ xe khi hẹn.\n- Giờ ghé: Ưu tiên buổi sáng. Nếu muốn thấy sân phơi hoặc ruộng cói, hỏi trước hôm đó bà con đang làm công đoạn nào. Gặp ngày mưa, có thể hẹn xem dệt trong nhà nếu hộ làm nghề sắp xếp được.\n- Thời lượng: Dành khoảng 60–90 phút để xem khung, nghe kể và thử vài lượt dệt. Nếu đã hẹn xem ruộng hoặc nhiều công đoạn, có thể dành nửa buổi. Đây là thời lượng gợi ý để xếp lịch.\n- Trước khi tới: Hỏi rõ hộ đón khách, hoạt động có thể thử và chi phí nếu có. Xin phép trước khi vào sân nhà, chụp người đang làm việc hoặc chạm vào khung dệt."
+        }
+      ]
+    },
+    "lang-banh-trang-hoa-da": {
+      "name": "Làng nghề bánh tráng Hòa Đa: câu chuyện của hạt gạo, đôi tay và nắng miền Trung",
+      "subtitle": "Trải nghiệm văn hóa ẩm thực",
+      "sections": [
+        {
+          "id": "cau-chuyen-mo-dau",
+          "title": "Câu chuyện mở đầu",
+          "body": "Ở Hòa Đa, bánh tráng bắt đầu từ hạt gạo, đôi tay người thợ và cái nắng miền Trung. Chiếc bánh mộc mạc ấy theo người dân vào bữa cơm, ngày giỗ, ngày Tết; với người xa quê, còn là món quà gợi nhớ quê nhà."
+        },
+        {
+          "id": "tu-hat-gao-thanh-banh-trang",
+          "title": "Từ hạt gạo thành bánh tráng",
+          "body": "Gạo được ngâm, xay thành bột rồi tráng mỏng trên khuôn vải đặt trên nồi nước sôi. Bánh chín được lấy ra, trải lên vỉ và phơi khô. Người thợ phải tráng đều tay, canh độ chín và chọn cách phơi phù hợp để bánh không rách hay nứt. Bánh Hòa Đa nổi tiếng bởi mùi thơm của gạo, độ dẻo khi nhúng nước và ít bị rách khi cuốn."
+        },
+        {
+          "id": "lang-nghe-hom-nay",
+          "title": "Làng nghề hôm nay",
+          "body": "Nghề làm bánh tráng được truyền qua nhiều thế hệ. Dù chưa có tư liệu xác định chính xác nghề bắt đầu từ khi nào, các nguồn địa phương ghi nhận nghề đã tồn tại hơn một thế kỷ. Năm 2022, Nghề làm bánh tráng Phú Yên được ghi danh là Di sản văn hóa phi vật thể quốc gia.\n\nBánh tráng vừa là món ăn quen thuộc, vừa là sinh kế của nhiều hộ dân. Một số cơ sở đã dùng máy để tăng sản lượng, nhưng kỹ năng chọn gạo, tráng bánh và phơi bánh vẫn được gìn giữ. Làng nghề cũng đối mặt với khó khăn về thời tiết, đầu ra và việc thế hệ trẻ tìm công việc khác."
+        },
+        {
+          "id": "nguoi-giu-nghe",
+          "title": "Người giữ nghề",
+          "body": "Nghề bánh tráng được truyền qua nhiều thế hệ trong các gia đình Hòa Đa. Báo Phú Yên từng ghi nhận bà Nguyễn Thị Níu, người có hơn 40 năm làm nghề, cùng con dâu là chị Võ Thị Gương bên lò bánh. Câu chuyện của họ cho thấy nghề được trao truyền bằng cách vừa làm vừa học, từ chọn gạo đến tráng bánh đều cần kinh nghiệm. Đây là những ghi nhận trong bài báo trước đây; nên xác nhận với cơ sở địa phương nếu muốn giới thiệu họ là người hiện còn làm nghề."
+        },
+        {
+          "id": "trai-nghiem-tai-lang",
+          "title": "Trải nghiệm tại làng",
+          "body": "Bạn có thể quan sát người dân tráng bánh, nghe kể về nghề và mua bánh tại cơ sở. Nếu chủ hộ đồng ý, bạn có thể thử tráng một chiếc bánh. Hãy liên hệ trước để hỏi giờ sản xuất; ngày mưa có thể không có hoạt động phơi bánh."
+        },
+        {
+          "id": "thong-tin-hanh-trinh",
+          "title": "Thông tin hành trình",
+          "body": "- Địa chỉ: Thôn Hòa Đa, xã Tuy An Nam, tỉnh Đắk Lắk; trước đây thuộc xã An Mỹ, huyện Tuy An, tỉnh Phú Yên.\n- Di chuyển: Gần Quốc lộ 1A, cách trung tâm Tuy Hòa cũ khoảng 15 km về phía bắc.\n- Thời gian tham quan: Khoảng 45–90 phút; nên hỏi trước về giờ làm và khả năng đón khách.\n- Lưu ý: Đây là khu dân cư và nơi sản xuất của người dân. Hãy xin phép trước khi chụp ảnh hoặc vào khu vực làm bánh."
+        },
+        {
+          "id": "thong-diep-bao-ton",
+          "title": "Thông điệp bảo tồn",
+          "body": "Thưởng thức bánh, mua sản phẩm tại làng và lắng nghe câu chuyện của người thợ là những cách giản dị để góp phần giữ nghề Hòa Đa."
+        }
+      ]
+    },
+    "lang-choi-dot-my-thanh": {
+      "name": "Làng nghề chổi đót Mỹ Thành",
+      "subtitle": "Trải nghiệm nghề thủ công truyền thống tại vùng Phú Yên xưa",
+      "sections": [
+        {
+          "id": "cau-chuyen-mo-dau",
+          "title": "Câu chuyện mở đầu",
+          "body": "Ở Mỹ Thành, làm chổi không chỉ là một công việc mà còn là kỹ năng được học từ gia đình và xóm làng. Trẻ nhỏ tập tước đót, lớn lên học bó, quấn cán và bện chổi. Nghề được địa phương giới thiệu là đã tồn tại gần trăm năm; làng nghề được công nhận chính thức vào năm 2007."
+        },
+        {
+          "id": "tu-cong-dot-thanh-cay-choi",
+          "title": "Từ cọng đót thành cây chổi",
+          "body": "Người thợ chọn và tước đót, bó thành từng phần, quấn cán, bện chặt rồi chỉnh đầu chổi cho đều. Mỗi công đoạn cần sự khéo léo và lực tay phù hợp để cây chổi chắc, bền và đẹp. Ngày nay, các hộ còn làm nhiều loại chổi với cán và cách hoàn thiện khác nhau."
+        },
+        {
+          "id": "lang-nghe-hom-nay",
+          "title": "Làng nghề hôm nay",
+          "body": "Nghề chổi tạo việc làm cho nhiều người dân, trong đó có những người làm tại xưởng hoặc nhận từng công đoạn về nhà. Sản phẩm được đưa đến nhiều tỉnh; chổi Mỹ Thành cũng đã được công nhận OCOP 3 sao. Mùa sản xuất thường nhộn nhịp hơn vào dịp cuối năm, khi các gia đình chuẩn bị dọn dẹp đón Tết.\n\nNguồn đót được thu mua từ nơi khác, nên việc bảo quản nguyên liệu và thời tiết có thể ảnh hưởng đến sản xuất. Trận lũ năm 2025 từng làm hư hại nguyên liệu và chổi thành phẩm của một số hộ; du khách nên hỏi trước về tình hình hoạt động khi lên kế hoạch ghé thăm."
+        },
+        {
+          "id": "nguoi-giu-nghe",
+          "title": "Người giữ nghề",
+          "body": "Nghề chổi ở Mỹ Thành được truyền từ thế hệ này sang thế hệ khác. Ông Phan Văn Long là thế hệ thứ ba trong gia đình tiếp nối nghề bó chổi; nhiều người dân cũng học nghề bằng cách quan sát ông bà, cha mẹ rồi làm thành thạo từng công đoạn. Nhờ những người thợ ấy, nghề truyền thống vẫn tiếp tục tạo việc làm và sinh kế cho cộng đồng địa phương."
+        },
+        {
+          "id": "trai-nghiem-tai-lang",
+          "title": "Trải nghiệm tại làng",
+          "body": "Khi đến trải nghiệm làng nghề, bạn có thể quan sát người dân làm chổi, thử một công đoạn đơn giản và mua sản phẩm trực tiếp. Một số hoạt động trải nghiệm cho học sinh từng được tổ chức tại làng. Vì đây là nơi người dân sinh sống và sản xuất, hãy xin phép trước khi vào xưởng hoặc chụp ảnh."
+        },
+        {
+          "id": "thong-tin-hanh-trinh",
+          "title": "Thông tin hành trình",
+          "body": "- Địa chỉ: Thôn Mỹ Thành, xã Phú Hòa 1, tỉnh Đắk Lắk; trước đây thuộc xã Hòa Thắng, huyện Phú Hòa, tỉnh Phú Yên.\n- Di chuyển: Làng nằm gần Quốc lộ 25, cách trung tâm Tuy Hòa cũ khoảng 7 km về phía tây. Xe máy hoặc ô tô đều phù hợp.\n- Thời gian tham quan: Dự trù khoảng 45–60 phút; nên liên hệ trước để hỏi giờ làm và khả năng trải nghiệm.\n- Gợi ý: Dịp cuối năm thường là mùa sản xuất bận rộn, nhưng lịch hoạt động tùy từng cơ sở."
+        },
+        {
+          "id": "thong-diep-bao-ton",
+          "title": "Thông điệp bảo tồn",
+          "body": "Ghé thăm, lắng nghe câu chuyện của người thợ và mua sản phẩm tại cơ sở là những cách thiết thực để góp phần duy trì nghề truyền thống Mỹ Thành."
+        }
+      ]
+    },
+    "lang-chai-xuan-hai": {
+      "name": "Làng chài Xuân Hải, Sông Cầu",
+      "subtitle": "Trải nghiệm đời sống ngư dân",
+      "sections": [
+        {
+          "id": "cau-chuyen-mo-dau",
+          "title": "Câu chuyện mở đầu",
+          "body": "Dưới chân đèo Cù Mông, những chiếc thúng chai nối nhau ra biển khi trời còn sớm. Với ngư dân Xuân Hải, thúng chai vừa là phương tiện đánh bắt gần bờ, vừa là một phần quen thuộc của nhịp sống làng biển."
+        },
+        {
+          "id": "tu-chiec-thung-chai-den-me-ca",
+          "title": "Từ chiếc thúng chai đến mẻ cá",
+          "body": "Ngư dân dùng thúng chai và lưới để đánh bắt ven bờ, thường tìm đến vùng vịnh, eo biển và gành đá kín sóng. Cá sau chuyến biển được đưa vào bờ, nơi gia đình và thương lái cùng tham gia thu mua. Theo VTV, nghề đánh bắt bằng thúng chai ở Xuân Hải hình thành hơn 15 năm trước thời điểm bài viết năm 2023."
+        },
+        {
+          "id": "nguoi-giu-nghe",
+          "title": "Người giữ nghề",
+          "body": "Ngư dân là những người trực tiếp gìn giữ nghề biển qua kinh nghiệm chọn ngư trường, thả lưới và đọc thời tiết. Một phóng sự năm 2022 ghi nhận lão ngư Nguyễn Em cùng hàng trăm ngư dân Xuân Hải vẫn bền bỉ đánh cá bằng thúng chai. Đây là nhân vật được báo chí ghi nhận tại thời điểm đó; nên xác nhận với địa phương trước khi giới thiệu như một ngư dân hiện còn hành nghề.\n\nĐánh bắt gần bờ và nuôi trồng thủy sản là sinh kế quan trọng của vùng Sông Cầu. Thời tiết, nguồn lợi biển và môi trường vịnh đều ảnh hưởng trực tiếp đến cuộc sống người dân."
+        },
+        {
+          "id": "trai-nghiem-tai-lang",
+          "title": "Trải nghiệm tại làng",
+          "body": "Bạn có thể ngắm thúng chai, quan sát nhịp sống ở bến và tìm hiểu cách ngư dân chuẩn bị cho chuyến biển. Hoạt động ra khơi cùng ngư dân phụ thuộc thời tiết và sự đồng ý của chủ thuyền; hãy hỏi trước, không tự ý lên thuyền hoặc vào khu vực làm việc."
+        },
+        {
+          "id": "thong-tin-hanh-trinh",
+          "title": "Thông tin hành trình",
+          "body": "- Địa chỉ hiện nay: Khu vực Xuân Hải, xã Xuân Lộc, tỉnh Đắk Lắk. Trước năm 2025, nơi đây thuộc xã Xuân Hải, thị xã Sông Cầu, tỉnh Phú Yên.\n- Di chuyển: Từ Tuy Hòa cũ, đi Quốc lộ 1A về phía bắc, qua đèo Cù Mông và theo biển chỉ dẫn vào Xuân Hải.\n- Thời điểm gợi ý: Đến sớm để có cơ hội quan sát hoạt động ở bến; lịch tàu về phụ thuộc chuyến biển và thời tiết.\n- Lưu ý: Đây là làng dân cư đang hoạt động. Giữ khoảng cách an toàn với thuyền và ngư cụ; xin phép trước khi chụp ảnh người dân."
+        },
+        {
+          "id": "thong-diep-bao-ton",
+          "title": "Thông điệp bảo tồn",
+          "body": "Tôn trọng không gian làm nghề, giữ sạch bãi biển và ưu tiên mua hải sản từ người dân địa phương để góp phần ủng hộ sinh kế làng chài."
+        }
+      ]
+    },
+    "lang-ruou-quan-de": {
+      "name": "Làng nghề rượu Quán Đế",
+      "subtitle": "Trải nghiệm văn hóa ẩm thực",
+      "sections": [
+        {
+          "id": "cau-chuyen-mo-dau",
+          "title": "Câu chuyện mở đầu",
+          "body": "Ở vùng Sông Cầu, rượu Quán Đế được nấu trong các gia đình và từng bán cho khách đi trên tuyến đường Bắc – Nam. Tên rượu thường gắn với giai thoại “tiến vua”, nhưng tư liệu địa phương tui tìm được chưa xác nhận chi tiết này; báo Phú Yên ghi lại câu chuyện rượu nổi tiếng nhờ phục vụ khách đường xa và quan lại qua vùng."
+        },
+        {
+          "id": "tu-hat-gao-thanh-ruou",
+          "title": "Từ hạt gạo thành rượu",
+          "body": "Gạo được nấu thành cơm, trộn men rồi ủ lên men. Sau đó, cơm rượu được chưng cất để tạo thành rượu. Một số cơ sở đã dùng nồi điện và thiết bị lọc để kiểm soát quá trình nấu, giúp sản phẩm ổn định hơn."
+        },
+        {
+          "id": "nguoi-giu-nghe",
+          "title": "Người giữ nghề",
+          "body": "Nghề được truyền qua các hộ gia đình ở khu vực Xuân Lộc và Xuân Bình cũ. Cơ sở của ông Lâm Văn Dạy từng được báo địa phương ghi nhận đầu tư thiết bị nấu và lọc rượu; sản phẩm của cơ sở đạt OCOP 3 sao năm 2021. Tuy vậy, làng nghề từng có thời điểm mai một, chỉ còn một số hộ duy trì sản xuất."
+        },
+        {
+          "id": "trai-nghiem-tai-lang",
+          "title": "Trải nghiệm tại làng",
+          "body": "Khi trải nghiệm ở làng nghề, bạn có thể tìm hiểu quy trình ủ và chưng cất, nghe người làm nghề kể chuyện sản phẩm và mua rượu có nhãn mác, nguồn gốc rõ ràng."
+        },
+        {
+          "id": "thong-tin-hanh-trinh",
+          "title": "Thông tin hành trình",
+          "body": "- Khu vực: Các làng nghề thuộc xã Xuân Lộc và xã Xuân Cảnh hiện nay; trước đây thuộc các xã Xuân Lộc và Xuân Bình, thị xã Sông Cầu, tỉnh Phú Yên.\n- Di chuyển: Từ Tuy Hòa cũ, đi Quốc lộ 1A về phía bắc đến khu vực Sông Cầu; nên xác nhận địa chỉ cơ sở trước khi đi.\n- Lưu ý: Đây là cơ sở sản xuất, không phải điểm tham quan có giờ mở cửa cố định. Nếu có thưởng thức rượu, không lái xe sau đó."
+        },
+        {
+          "id": "thong-diep-bao-ton",
+          "title": "Thông điệp bảo tồn",
+          "body": "Tìm hiểu cả câu chuyện sản phẩm lẫn cách làm để thấy rượu Quán Đế vừa là đặc sản, vừa là một nghề gia đình đang thích nghi với thị trường."
+        }
+      ]
+    },
+    "dan-thung": {
+      "name": "Làng nghề đan thúng chai Phú Mỹ",
+      "subtitle": "Trải nghiệm văn hóa thủ công",
+      "sections": [
+        {
+          "id": "gioi-thieu-so-luoc",
+          "title": "Giới thiệu sơ lược",
+          "body": "Về vùng Tuy An, bạn có thể ghé làng Phú Mỹ, nơi được người dân quen gọi là “làng thúng chai”. Làng hiện thuộc xã Tuy An Bắc, tỉnh Đắk Lắk; trước đây thuộc xã An Dân, huyện Tuy An, tỉnh Phú Yên.\n\nNhững chiếc thúng chai tròn trịa, đan từ tre, là phương tiện quen thuộc của ngư dân miền biển, phục vụ đánh bắt gần bờ, câu mực và vận chuyển hàng hóa từ bờ ra thuyền lớn. Không chỉ là một sản phẩm thủ công, mỗi chiếc thúng còn thể hiện sự khéo léo và kinh nghiệm được truyền qua nhiều thế hệ người thợ."
+        },
+        {
+          "id": "lich-su-va-dau-an",
+          "title": "Lịch sử và dấu ấn",
+          "body": "Nghề đan thúng chai ở Phú Mỹ đã hình thành từ lâu, nhưng hiện chưa có tư liệu xác định chính xác năm ra đời. Theo những ghi chép địa phương, nghề được truyền từ đời này sang đời khác và từng là sinh kế của nhiều gia đình trong làng.\n\nThời kỳ phát triển mạnh, Phú Mỹ có khoảng 50 hộ với hàng trăm lao động làm nghề. Tuy nhiên, sự xuất hiện của thúng composite và thu nhập bấp bênh khiến nhiều người dần bỏ nghề. Đến năm 2026, làng nghề đang có dấu hiệu hồi sinh nhờ mở rộng đầu ra sang các khu du lịch, khách sạn và hoạt động trải nghiệm văn hóa.\n\nĐiểm đặc biệt của thúng chai Phú Mỹ nằm ở kỹ thuật tạo hình bằng **hầm đất** và phương pháp chống thấm truyền thống bằng **phân bò tươi kết hợp dầu rái**. Đây là những bí quyết được người thợ gìn giữ qua nhiều thế hệ."
+        },
+        {
+          "id": "trai-nghiem-tai-cho",
+          "title": "Trải nghiệm tại chỗ",
+          "body": "Đến Phú Mỹ, bạn có thể ghé các cơ sở làm thúng để quan sát quy trình thủ công của người thợ.\n\nMột chiếc thúng chai phải trải qua nhiều công đoạn:\n\n- **Chẻ và vót tre:** Tre mỡ được chọn lọc, chẻ thành nan mỏng rồi phơi nắng.\n- **Đan mê:** Các nan tre được đan khít với nhau để tạo phần đáy và thân thúng.\n- **Lận thúng:** Người thợ đặt mê tre vào hầm đất, dùng chày và dụng cụ chuyên dụng để tạo hình tròn đều.\n- **Nức vành:** Cố định vành tre bằng dây cước để giữ dáng và độ cân bằng.\n- **Chống thấm:** Trét phân bò tươi để lấp các khe nan, sau đó quét dầu rái và phơi nắng để hoàn thiện sản phẩm.\n\nNếu có dịp, hãy thử hỏi người thợ về kỹ thuật lận thúng bằng hầm đất. Đây là công đoạn đòi hỏi nhiều kinh nghiệm vì chỉ cần tạo hình không đều, chiếc thúng có thể mất cân bằng khi xuống nước. Bạn cũng có thể hỏi cơ sở về hoạt động trải nghiệm hoặc thử một công đoạn dưới sự hướng dẫn của người làm nghề."
+        },
+        {
+          "id": "thoi-diem-ly-tuong",
+          "title": "Thời điểm lý tưởng",
+          "body": "- **Buổi sáng hoặc ban ngày:** Thích hợp để quan sát các công đoạn làm thúng và trò chuyện với người thợ.\n- **Ngày nắng:** Thuận lợi hơn để xem hoạt động phơi tre, phơi thúng và quét dầu rái.\n- Nên liên hệ trước với cơ sở để xác nhận thời gian sản xuất và khả năng đón khách, tránh đến vào lúc không có hoạt động."
+        },
+        {
+          "id": "luu-y-khi-ghe-tham",
+          "title": "Lưu ý khi ghé thăm",
+          "body": "- Xin phép trước khi vào xưởng hoặc chụp ảnh người thợ.\n- Không tự ý chạm vào dụng cụ, nguyên liệu và những chiếc thúng đang hoàn thiện.\n- Cẩn thận khi di chuyển quanh khu vực có hầm đất và dụng cụ sản xuất.\n- Nếu muốn trải nghiệm đan thúng, hãy hỏi người thợ trước và làm theo hướng dẫn.\n- Ưu tiên mua sản phẩm trực tiếp tại cơ sở để ủng hộ người dân giữ nghề."
+        },
+        {
+          "id": "doi-loi-tu-xu-nau",
+          "title": "Đôi lời từ xứ Nẫu",
+          "body": "Có lẽ điều thú vị nhất khi ghé Phú Mỹ không chỉ nằm ở những chiếc thúng chai tròn trịa, mà còn ở cách người thợ biến những thanh tre bình thường thành một phương tiện có thể lênh đênh trên biển.\n\nTừ việc chọn tre, vót nan đến lận vành, trét từng lớp chống thấm, mỗi công đoạn đều cần sự kiên nhẫn và kinh nghiệm. Một chiếc thúng có thể mất nhiều ngày để hoàn thiện, nhưng lại theo ngư dân qua bao chuyến biển.\n\nĐến đây, hãy dành chút thời gian trò chuyện với người thợ và nhìn cách họ làm nghề. Bởi đôi khi, giá trị của một làng nghề không chỉ nằm trong sản phẩm được tạo ra, mà còn ở những đôi tay vẫn đang miệt mài giữ lại nghề của cha ông."
+        }
+      ]
+    },
+    "lang-nuoc-mam-ganh-do": {
+      "name": "Làng nghề nước mắm Gành Đỏ",
+      "subtitle": "Trải nghiệm văn hóa ẩm thực",
+      "sections": [
+        {
+          "id": "cau-chuyen-mo-dau",
+          "title": "Câu chuyện mở đầu",
+          "body": "Gành Đỏ nép bên vịnh Xuân Đài, nơi nghề làm nước mắm được truyền qua nhiều thế hệ. Tên làng gắn với những gành đá màu nâu đỏ ven biển; người cao tuổi kể rằng trước đây nơi này từng được gọi là An Đô."
+        },
+        {
+          "id": "tu-ca-bien-thanh-giot-mam",
+          "title": "Từ cá biển thành giọt mắm",
+          "body": "Nước mắm Gành Đỏ làm từ cá cơm tươi và muối Tuyết Diêm. Một số cơ sở phối cá cơm với cá nục, rồi ủ chượp trong thùng gỗ khoảng 12–16 tháng. Sau thời gian ủ, mắm được rút cốt, lọc và đóng chai; mỗi gia đình có thể giữ bí quyết riêng về tỷ lệ và cách ủ."
+        },
+        {
+          "id": "nguoi-giu-nghe",
+          "title": "Người giữ nghề",
+          "body": "Bà Dương Thị Chuyên, chủ cơ sở nước mắm Bà Mười, được Báo Đắk Lắk ghi nhận là thế hệ thứ ba trong gia đình làm nghề; cơ sở đã duy trì cách ủ chượp truyền thống hơn 40 năm. Hiện làng có 9 hộ tiếp tục sản xuất nước mắm truyền thống, bên cạnh các hộ làm hải sản khô và đánh bắt. Một số cơ sở cải tiến khâu chiết rót, đóng chai và truy xuất nguồn gốc để đưa sản phẩm đến nhiều khách hàng hơn."
+        },
+        {
+          "id": "trai-nghiem-tai-lang",
+          "title": "Trải nghiệm tại làng",
+          "body": "Nếu cơ sở nhận khách, bạn có thể tìm hiểu cách chọn cá, ủ mắm và chắt nước cốt, sau đó mua sản phẩm tại nơi sản xuất. Hãy liên hệ trước vì các hộ chủ yếu làm việc tại cơ sở gia đình; không phải nơi nào cũng có lịch tham quan cố định."
+        },
+        {
+          "id": "thong-tin-hanh-trinh",
+          "title": "Thông tin hành trình",
+          "body": "- Địa chỉ: Khu phố An Thạnh, phường Xuân Đài, tỉnh Đắk Lắk; trước đây thuộc phường Xuân Đài, thị xã Sông Cầu, tỉnh Phú Yên.\n- Di chuyển: Làng nằm dọc Quốc lộ 1A; có thể đi xe máy hoặc ô tô. Hỏi trước cơ sở muốn ghé để tìm đúng điểm.\n- Thời điểm gợi ý: Mùa thu mua cá thường rộn ràng từ tháng Giêng đến tháng Ba âm lịch; các công đoạn ủ và đóng chai diễn ra theo từng mẻ quanh năm.\n- Lưu ý: Đây là khu dân cư và nơi sản xuất. Xin phép trước khi vào xưởng hoặc chụp ảnh; nếu thử rượu mắm hay sản phẩm có cồn, không lái xe sau đó."
+        },
+        {
+          "id": "goi-y-bao-ton",
+          "title": "Gợi ý bảo tồn",
+          "body": "Mua sản phẩm có nhãn và thông tin cơ sở rõ ràng là cách thiết thực để ủng hộ những gia đình đang tiếp tục giữ nghề."
+        }
+      ]
+    }
+  }
+}

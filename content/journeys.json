@@ -1,0 +1,414 @@
+{
+  "map": {
+    "image": "/media/maps/Phu_Yen_map.png",
+    "clouds": "/media/maps/crayon-clouds.png",
+    "heading": "Bạn sẽ đi đến đâu?",
+    "description": "Mở một miền đất. Gặp những câu chuyện vẫn đang được kể."
+  },
+  "provinces": [
+    "An Giang",
+    "Bà Rịa - Vũng Tàu",
+    "Bắc Giang",
+    "Bắc Kạn",
+    "Bạc Liêu",
+    "Bắc Ninh",
+    "Bến Tre",
+    "Bình Định",
+    "Bình Dương",
+    "Bình Phước",
+    "Bình Thuận",
+    "Cà Mau",
+    "Cần Thơ",
+    "Cao Bằng",
+    "Đà Nẵng",
+    "Đắk Lắk",
+    "Đắk Nông",
+    "Điện Biên",
+    "Đồng Nai",
+    "Đồng Tháp",
+    "Gia Lai",
+    "Hà Giang",
+    "Hà Nam",
+    "Hà Nội",
+    "Hà Tĩnh",
+    "Hải Dương",
+    "Hải Phòng",
+    "Hậu Giang",
+    "Hòa Bình",
+    "Hưng Yên",
+    "Khánh Hòa",
+    "Kiên Giang",
+    "Kon Tum",
+    "Lai Châu",
+    "Lâm Đồng",
+    "Lạng Sơn",
+    "Lào Cai",
+    "Long An",
+    "Nam Định",
+    "Nghệ An",
+    "Ninh Bình",
+    "Ninh Thuận",
+    "Phú Thọ",
+    "Phú Yên",
+    "Quảng Bình",
+    "Quảng Nam",
+    "Quảng Ngãi",
+    "Quảng Ninh",
+    "Quảng Trị",
+    "Sóc Trăng",
+    "Sơn La",
+    "Tây Ninh",
+    "Thái Bình",
+    "Thái Nguyên",
+    "Thanh Hóa",
+    "Thừa Thiên Huế",
+    "Tiền Giang",
+    "TP. Hồ Chí Minh",
+    "Trà Vinh",
+    "Tuyên Quang",
+    "Vĩnh Long",
+    "Vĩnh Phúc",
+    "Yên Bái"
+  ],
+  "places": [
+    {
+      "slug": "thap-nghinh-phong",
+      "kind": "destination",
+      "category": "KIẾN TRÚC",
+      "name": "Tháp Nghinh Phong",
+      "subtitle": "Nơi gió kể chuyện",
+      "intro": "Giữa không gian ven biển Tuy Hòa, hai khối tháp vươn lên như một cuộc đối thoại giữa đá và gió.",
+      "paragraphs": [
+        "Tháp Nghinh Phong tọa lạc tại quảng trường Nghinh Phong, thành phố Tuy Hòa xưa. Đây là công trình kiến trúc đương đại mang tính biểu tượng của vùng đất Phú Yên, nơi giao thoa giữa văn hóa truyền thống và tư duy thiết kế hiện đại. Không chỉ là một địa điểm tham quan, tháp Nghinh Phong còn là hình ảnh đại diện cho tinh thần đoàn kết, niềm tự hào nguồn cội và vẻ đẹp của thành phố biển."
+      ],
+      "image": "/media/pic/destinations/nghinh_phong_2.webp",
+      "imageAlt": "Cảnh quan Phú Yên - ảnh minh họa vùng miền, đang bổ sung ảnh địa điểm",
+      "gallery": [
+        "/media/pic/destinations/nghinh_phong_1.jpg",
+        "/media/pic/destinations/nghinh_phong.webp"
+      ],
+      "icon": "",
+      "x": 70,
+      "y": 60,
+      "source": {
+        "label": "Cục Du lịch Quốc gia Việt Nam",
+        "url": "https://vietnamtourism.gov.vn/printer/54780?type=1"
+      },
+      "mapsQuery": "Tháp Nghinh Phong Phú Yên"
+    },
+    {
+      "slug": "nui-nhan",
+      "kind": "destination",
+      "category": "DI SẢN",
+      "name": "Núi Nhạn",
+      "subtitle": "Dấu thời gian trên những viên gạch đỏ",
+      "intro": "Trên núi Nhạn, một công trình kiến trúc Chăm lưu giữ dấu ấn lịch sử giữa lòng Tuy Hòa.",
+      "paragraphs": [
+        "Tháp Nhạn có cấu trúc gồm đế, thân và mái; các tầng thu nhỏ dần khi lên cao. Những chi tiết gạch và điêu khắc làm nên nét riêng của công trình.",
+        "Đây là một không gian di sản. Khi tham quan, hãy giữ yên tĩnh, tuân theo hướng dẫn tại chỗ và dành thời gian quan sát những chi tiết kiến trúc."
+      ],
+      "image": "/media/pic/destinations/nui_nhan_2.jpg",
+      "imageAlt": "Cảnh quan Phú Yên - ảnh minh họa vùng miền, đang bổ sung ảnh địa điểm",
+      "gallery": [
+        "/media/pic/destinations/nui_nhan.jpg",
+        "/media/pic/destinations/nui_nhan_3.jpeg",
+        "/media/pic/destinations/nui_nhan_1.jpg"
+      ],
+      "icon": "",
+      "x": 51,
+      "y": 60,
+      "source": {
+        "label": "Cục Du lịch Quốc gia Việt Nam",
+        "url": "https://vietnamtourism.gov.vn/post/60494"
+      },
+      "mapsQuery": "Tháp Nhạn Phú Yên"
+    },
+    {
+      "slug": "dan-thung",
+      "kind": "village",
+      "name": "Đan thúng chai Phú Mỹ",
+      "subtitle": "Một vòng tre, cả đời đi biển",
+      "intro": "Từ những nan tre, người thợ đan nên chiếc thúng gắn với cuộc sống ven biển. Ở An Dân, Tuy An, nghề đan thúng chai vẫn được duy trì.",
+      "paragraphs": [
+        "Hãy dành thời gian quan sát từng nan tre và hỏi người thợ trước khi chụp ảnh. Việc tham quan cần được cơ sở đồng ý trước."
+      ],
+      "image": "/media/pic/communities/dan_thung.jpg",
+      "imageAlt": "Người thợ đang đan thúng - Ảnh: Nguyễn Khánh Vũ Khoa",
+      "gallery": [],
+      "icon": "/media/pic/elements/thung_dan.png",
+      "x": 53,
+      "y": 49,
+      "source": {
+        "label": "Tạp chí điện tử Làng Nghề Việt Nam",
+        "url": "https://langngheviet.com.vn/kham-pha-nghe-dan-thung-chai-o-phu-my-30039.html"
+      },
+      "mapsQuery": "Đan thúng chai Phú Yên"
+    },
+    {
+      "slug": "chieu-coi",
+      "kind": "village",
+      "name": "Chiếu cói Phú Tân",
+      "subtitle": "Dệt những trưa hè bình dị",
+      "intro": "Nghề làm chiếu cói ở An Cư, Tuy An là một trong những nghề thủ công được duy trì tại Phú Yên.",
+      "paragraphs": [
+        "Tấm chiếu gắn với không gian sống của nhiều gia đình. Ghé thăm làng nghề để tìm hiểu công việc của người dệt và câu chuyện phía sau từng sản phẩm."
+      ],
+      "image": "/media/pic/communities/chieu.jpg",
+      "imageAlt": "Ảnh làng nghề chiếu cói Phú Tân - Nguồn: Phú Trung",
+      "gallery": [],
+      "icon": "/media/pic/elements/chieu_coi.png",
+      "x": 34,
+      "y": 61,
+      "source": {
+        "label": "Tạp chí điện tử Làng Nghề Việt Nam - Chiếu cói Phú Tân",
+        "url": "https://langngheviet.com.vn/phu-yen-lang-nghe-det-chieu-coi-phu-tan-lam-du-lich-31248.html"
+      },
+      "mapsQuery": "Chiếu cói Phú Tân Phú Yên"
+    },
+    {
+      "slug": "banh-trang",
+      "kind": "village",
+      "name": "Bánh tráng Hòa Đa",
+      "subtitle": "Một miền tuổi thơ trong hương gạo",
+      "intro": "Làng nghề bánh tráng Hòa Đa thuộc An Mỹ, Tuy An. Bánh tráng là một phần quen thuộc trong đời sống và ẩm thực Phú Yên.",
+      "paragraphs": [
+        "Ghé làng nghề để tìm hiểu công việc phía sau món ăn quen. Lịch tham quan và trải nghiệm cần được cơ sở xác nhận trước."
+      ],
+      "image": "/media/pic/communities/banh_trang.webp",
+      "imageAlt": "Bánh tráng Hòa Đa được phơi trên những nong tre - Ảnh: Travellive+",
+      "gallery": [],
+      "icon": "/media/pic/elements/banh_trang.png",
+      "x": 63,
+      "y": 66,
+      "source": {
+        "label": "Báo Đắk Lắk - Làng nghề bánh tráng Hòa Đa",
+        "url": "https://phuyen.baodaklak.vn/89/287906/bao-ton-va-phat-trien-lang-nghe-banh-trang-phu-yen-di-san-phi-vat-the-quoc-gia-ky-1.html"
+      },
+      "mapsQuery": "Bánh tráng Hòa Đa Phú Yên"
+    },
+    {
+      "slug": "nuoc-mam",
+      "kind": "village",
+      "name": "Nước mắm Gành Đỏ",
+      "subtitle": "Giữ lại vị biển đưa vào đời sống",
+      "intro": "Gành Đỏ ở vùng Sông Cầu được biết đến với nghề làm nước mắm truyền thống. Câu chuyện nghề gắn với đời sống của những gia đình ven biển.",
+      "paragraphs": [
+        "Hãy liên hệ cơ sở trước khi ghé thăm để tìm hiểu nghề và câu chuyện của những gia đình làm nước mắm."
+      ],
+      "image": "/media/pic/communities/mam_1.jpeg",
+      "imageAlt": "Đổ mắm vào chum",
+      "gallery": [],
+      "icon": "/media/pic/elements/nuoc_mam.png",
+      "x": 67,
+      "y": 36,
+      "source": {
+        "label": "Tạp chí điện tử Làng Nghề Việt Nam - Nuớc mắm Gành Đỏ",
+        "url": "https://langngheviet.com.vn/phu-yen-say-dam-huong-vi-nuoc-mam-ganh-do-31466.html"
+      },
+      "mapsQuery": "Nước mắm Gành Đỏ Phú Yên"
+    },
+    {
+      "slug": "lang-chai",
+      "kind": "village",
+      "name": "Làng chài Xuân Hải",
+      "subtitle": "Theo nhịp người miền biển",
+      "intro": "Những làng biển Sông Cầu gắn với chiếc thúng chai và nghề chài lưới. Ở Xuân Hải, phương tiện nhỏ bé ấy vẫn hiện diện trong cuộc mưu sinh của nhiều gia đình ngư dân.",
+      "paragraphs": [
+        "Báo Phú Yên ghi lại nhịp đánh bắt bằng thúng ở Xuân Hải, cũng như tại Xuân Phương, Xuân Thành và Xuân Đài. Phía sau khung cảnh biển là công việc phụ thuộc nhiều vào gió, sóng và mùa vụ.",
+        "Ghé làng chài để quan sát đời sống, hỏi chuyện và tôn trọng không gian làm việc của người dân. Lịch đón khách và hoạt động trải nghiệm cần được trao đổi trước."
+      ],
+      "image": "/media/pic/communities/chai.jpg",
+      "imageAlt": "Chuẩn bị ra khơi làng chài Xuân Hải - Ảnh: Phụng Ngô",
+      "gallery": [],
+      "icon": "/media/pic/elements/lang_chai.png",
+      "x": 61,
+      "y": 19,
+      "source": {
+        "label": "Cẩm nang du lịch Mia - Làng chài Xuân Hải",
+        "url": "https://mia.vn/cam-nang-du-lich/lang-chai-xuan-hai-binh-di-o-chon-hoa-vang-tren-co-xanh-11503"
+      },
+      "mapsQuery": "Làng chài Xuân Hải, Sông Cầu, Phú Yên"
+    },
+    {
+      "slug": "ruou-quan-de",
+      "kind": "village",
+      "name": "Rượu Quán Đế",
+      "subtitle": "Chuyện nghề bên bếp",
+      "intro": "Rượu Quán Đế gắn với vùng Xuân Bình, Sông Cầu. Từ nghề nấu thủ công trong các gia đình, một số cơ sở đã đầu tư thiết bị để phát triển sản phẩm làng nghề.",
+      "paragraphs": [
+        "Câu chuyện ở đây là cách một nghề truyền thống thích nghi với đời sống mới. Theo ghi nhận của Báo Phú Yên, các cơ sở được hỗ trợ đầu tư thiết bị nấu rượu, hướng tới xây dựng sản phẩm đặc trưng của Sông Cầu.",
+        "Nếu muốn tìm hiểu quy trình làm nghề, hãy gửi yêu cầu để trao đổi trước với cơ sở. Trang chưa xác nhận lịch tham quan hay hoạt động dùng thử."
+      ],
+      "image": "/media/pic/communities/ruou_2.jpg",
+      "imageAlt": "Quyết tâm gắn bó với nghề nấu rượu Quán Đế",
+      "gallery": [],
+      "icon": "/media/pic/elements/ruou.png",
+      "x": 42,
+      "y": 33,
+      "source": {
+        "label": "Báo Phú Yên - Rượu Quán Đế",
+        "url": "https://phuyen.baodaklak.vn/82/271448/hien-dai-hoa-san-pham-lang-nghe-ruou-quan-de.html"
+      },
+      "mapsQuery": "Rượu Quán Đế Phú Yên"
+    },
+    {
+      "slug": "choi",
+      "kind": "village",
+      "name": "Chổi đót Mỹ Thành",
+      "subtitle": "Gom nắng thành vật dụng",
+      "intro": "Ở Mỹ Thành, Hòa Thắng, Phú Hòa, nghề bó chổi gắn với nhịp sống của nhiều gia đình. Những chiếc chổi được làm để dùng trong tỉnh và đưa đến nhiều địa phương khác.",
+      "paragraphs": [
+        "Vào mùa chuẩn bị Tết, các hộ làm nghề tăng sản xuất để đáp ứng nhu cầu dọn dẹp nhà cửa. Một vật dụng quen thuộc đi qua nhiều bàn tay trước khi đến mỗi gia đình.",
+        "Bạn có thể gửi lời hẹn để tìm hiểu công việc của người bó chổi. Việc tham quan và chụp ảnh cần được cơ sở đồng ý trước."
+      ],
+      "image": "/media/pic/communities/choi.jpeg",
+      "imageAlt": "Người làm chổi - Ảnh: Tạp chí điện tử Làng Nghề Việt Nam",
+      "gallery": [],
+      "icon": "/media/pic/elements/choi.png",
+      "x": 43,
+      "y": 78,
+      "source": {
+        "label": "Báo xã Phú Hòa - Làng nghề chổi đót Mỹ Thành",
+        "url": "https://phuhoa1.daklak.gov.vn/gioi-thieu/truyen-thong-van-hoa"
+      },
+      "mapsQuery": "Làng nghề chổi đót Mỹ Thành, Phú Yên"
+    },
+    {
+      "slug": "mui-dien",
+      "kind": "destination",
+      "category": "THIÊN NHIÊN",
+      "name": "Mũi Điện",
+      "subtitle": "Nơi đón bình minh đầu tiên trên đất liền",
+      "intro": "Mũi Điện (Mũi Đại Lãnh) là địa danh ven biển nổi tiếng với cảnh bình minh và ngọn hải đăng.",
+      "paragraphs": [
+        "Hải đăng trắng vững chãi giữa biển trời, dẫn bước du khách qua lối mòn uốn quanh sườn núi.",
+        "Buổi sáng sớm, khi sương còn vương trên cỏ, đứng ở đây nhìn mặt trời lên giữa biển là một ký ức khó quên."
+      ],
+      "image": "/media/pic/destinations/mui_dien_1.jpg",
+      "imageAlt": "Mũi Điện — hải đăng cực đông",
+      "gallery": [
+        "/media/pic/destinations/mui_dien_2.jpg",
+        "/media/pic/destinations/mui_dien_3.webp",
+        "/media/pic/destinations/mui_dien.jpg",
+        "/media/pic/destinations/mui_dien_4.jpg"
+      ],
+      "icon": "",
+      "x": 78,
+      "y": 80,
+      "source": {
+        "label": "Cục Du lịch Quốc gia Việt Nam",
+        "url": "https://vietnamtourism.gov.vn/"
+      },
+      "mapsQuery": "Mũi Điện Phú Yên"
+    },
+    {
+      "slug": "ganh-da-dia",
+      "kind": "destination",
+      "category": "THIÊN NHIÊN",
+      "name": "Gành Đá Đĩa",
+      "subtitle": "Kiệt tác đá bazan ven biển",
+      "intro": "Những khối đá bazan hình lục giác xếp chồng như chiếc đĩa khổng lồ — kỳ quan địa chất hiếm thấy.",
+      "paragraphs": [
+        "Hình thành từ hoạt động phun trào núi lửa hàng triệu năm trước, Gành Đá Đĩa là một trong những danh thắng đặc trưng nhất của Phú Yên.",
+        "Đi men theo mép sóng, chạm tay vào các khối đá đen bóng, cảm giác thiên nhiên gần đến lạ.",
+        "Buổi sáng sớm hoặc chiều muộn là thời điểm chụp ảnh đẹp nhất, nắng dịu và sóng không quá lớn."
+      ],
+      "image": "/media/pic/destinations/da_dia.jpg",
+      "imageAlt": "Gành Đá Đĩa — các khối đá lục giác",
+      "gallery": [
+        "/media/pic/destinations/da_dia_1.jpg",
+        "/media/pic/destinations/da_dia_2.jpg",
+        "/media/pic/destinations/da_dia_3.jpg",
+        "/media/pic/destinations/da_dia_4.jpg"
+      ],
+      "icon": "",
+      "x": 67,
+      "y": 10,
+      "source": {
+        "label": "Cục Du lịch Quốc gia Việt Nam",
+        "url": "https://vietnamtourism.gov.vn/"
+      },
+      "mapsQuery": "Gành Đá Đĩa Phú Yên"
+    },
+    {
+      "slug": "nha-tho-mang-lang",
+      "kind": "destination",
+      "category": "DI SẢN",
+      "name": "Nhà thờ Mằng Lăng",
+      "subtitle": "Dấu ấn kiến trúc Gothic 130 năm tuổi",
+      "intro": "Nhà thờ cổ kính nơi lưu giữ cuốn sách chữ Quốc ngữ đầu tiên của Việt Nam.",
+      "paragraphs": [
+        "Xây dựng năm 1892, nhà thờ mang phong cách Gothic với hai tháp chuông cao vút, nổi bật giữa làng quê yên bình.",
+        "Dưới hầm đá là nơi trưng bày cuốn Phép giảng tám ngày của Alexandre de Rhodes — cuốn sách in bằng chữ Quốc ngữ đầu tiên."
+      ],
+      "image": "/media/pic/destinations/mang_lang.webp",
+      "imageAlt": "Nhà thờ Mằng Lăng — kiến trúc Gothic cổ",
+      "gallery": [
+        "/media/pic/destinations/mang_lang_1.jpg",
+        "/media/pic/destinations/mang_lang_2.jpg",
+        "/media/pic/destinations/mang_lang_3.jpg"
+      ],
+      "icon": "",
+      "x": 47,
+      "y": 17,
+      "source": {
+        "label": "Cục Du lịch Quốc gia Việt Nam",
+        "url": "https://vietnamtourism.gov.vn/"
+      },
+      "mapsQuery": "Nhà thờ Mằng Lăng Phú Yên"
+    },
+    {
+      "slug": "bai-xep",
+      "kind": "destination",
+      "category": "THIÊN NHIÊN",
+      "name": "Bãi Xép",
+      "subtitle": "Thiên đường hoang sơ giữa biển",
+      "intro": "Bãi biển nhỏ với ba mảng màu — biển xanh, đồi cỏ và cát vàng — nổi tiếng qua phim 'Tôi thấy hoa vàng trên cỏ xanh'.",
+      "paragraphs": [
+        "Nằm cách thành phố Tuy Hòa khoảng 15km, Bãi Xép là nơi lý tưởng để tận hưởng vẻ đẹp nguyên sơ.",
+        "Đi bộ lên đồi cỏ, nhìn xuống vịnh biển trong vắt là một khoảnh khắc đáng để sống chậm."
+      ],
+      "image": "/media/pic/destinations/bai_xep.jpg",
+      "imageAlt": "Bãi Xép — bãi biển hoang sơ",
+      "gallery": [
+        "/media/pic/destinations/bai_xep_1.jpg",
+        "/media/pic/destinations/bai_xep_2.webp",
+        "/media/pic/destinations/bai_xep_3.jpg"
+      ],
+      "icon": "",
+      "x": 71,
+      "y": 50,
+      "source": {
+        "label": "Cục Du lịch Quốc gia Việt Nam",
+        "url": "https://vietnamtourism.gov.vn/"
+      },
+      "mapsQuery": "Bãi Xép Phú Yên"
+    },
+    {
+      "slug": "hon-yen",
+      "kind": "destination",
+      "category": "THIÊN NHIÊN",
+      "name": "Hòn Yến",
+      "subtitle": "Đảo đá giữa lòng biển xanh",
+      "intro": "Hòn Yến nổi lên giữa biển như một tác phẩm điêu khắc tự nhiên, nơi san hô lộ ra khi thủy triều rút.",
+      "paragraphs": [
+        "Khi thủy triều rút, có thể quan sát rạn san hô từ vị trí an toàn; không giẫm lên hoặc chạm vào san hô.",
+        "Người dân địa phương sống bằng nghề biển, luôn thân thiện và sẵn sàng kể chuyện vùng đất quê họ."
+      ],
+      "image": "/media/pic/destinations/hon_yen.jpg",
+      "imageAlt": "Hòn Yến — đảo đá và rạn san hô",
+      "gallery": [
+        "/media/pic/destinations/hon_yen_1.jpg",
+        "/media/pic/destinations/hon_yen_2.jpg"
+      ],
+      "icon": "",
+      "x": 76,
+      "y": 33,
+      "source": {
+        "label": "Cục Du lịch Quốc gia Việt Nam",
+        "url": "https://vietnamtourism.gov.vn/"
+      },
+      "mapsQuery": "Hòn Yến Phú Yên"
+    }
+  ]
+}

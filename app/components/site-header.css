@@ -1,0 +1,98 @@
+.globalHeader {
+  position: absolute;
+  z-index: 120;
+  inset: 0 0 auto;
+  display: grid;
+  height: 84px;
+  min-height: 84px;
+  grid-template-columns: minmax(0, 1fr) 112px minmax(0, 1fr);
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0 clamp(1rem, 4vw, 4.5rem);
+  border-bottom: 1px solid color-mix(in srgb, var(--brand-blue) 24%, transparent);
+  transition: background-color 260ms var(--ease-signature);
+}
+
+.globalBrand {
+  display: grid;
+  width: 112px;
+  height: 84px;
+  place-items: center;
+  overflow: visible;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+}
+
+.globalBrand img { display: block; width: 100%; height: 60px; object-fit: contain; object-position: center; }
+.globalNav { display: flex; align-items: center; gap: clamp(1rem, 3vw, 3rem); }
+.globalNavLeft { justify-content: flex-start; }
+.globalNavRight { justify-content: flex-end; }
+.globalNav a {
+  position: relative;
+  color: var(--ink);
+  font-size: clamp(0.67rem, 0.82vw, 0.82rem);
+  font-weight: 760;
+  letter-spacing: 0.07em;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+.globalNav a::after { content: ""; position: absolute; right: 0; bottom: -0.45rem; left: 0; height: 2px; background: var(--brand-red); transform: scaleX(0); transform-origin: right; transition: transform 220ms var(--ease-signature); }
+.globalNav a:hover::after, .globalNav a:focus-visible::after { transform: scaleX(1); transform-origin: left; }
+.globalHeaderAction { display: inline-flex; min-height: 44px; align-items: center; padding: 0.65rem 1rem; border-radius: 999px; background: var(--brand-red); color: white !important; }
+.headerUser { display: grid; width: 46px; height: 46px; flex: 0 0 46px; place-items: center; overflow: hidden; border: 2px solid var(--brand-red); border-radius: 50%; background: var(--brand-yellow); color: var(--brand-red); font-family: var(--font-display), sans-serif; font-size: 1.15rem; text-decoration: none; box-shadow: 3px 7px 18px rgba(37,37,37,.16); transition: transform 180ms var(--ease-signature), border-color 180ms ease; }
+.headerUser:hover, .headerUser:focus-visible { border-color: var(--brand-blue); transform: translateY(-2px) rotate(2deg); }
+.headerUser img { width: 100%; height: 100%; object-fit: cover; }
+.headerUserCompact { position: fixed; z-index: 151; top: clamp(1rem, 2vw, 1.6rem); right: clamp(1rem, 2vw, 1.6rem); width: 52px; height: 52px; }
+
+.menuTrigger {
+  position: fixed;
+  z-index: 151;
+  top: clamp(1rem, 2vw, 1.6rem);
+  left: clamp(1rem, 2vw, 1.6rem);
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  border: 1.5px solid var(--ink);
+  border-radius: 16px;
+  background: var(--brand-yellow);
+  color: var(--ink);
+  box-shadow: 4px 7px 16px rgba(37, 37, 37, 0.18);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-14px) rotate(-3deg);
+  transition: opacity 220ms ease, transform 360ms cubic-bezier(.2,.8,.2,1), background-color 160ms ease;
+}
+.menuTrigger:hover { background: var(--brand-sky); }
+.menuTrigger svg { width: 30px; height: 30px; overflow: visible; }
+.menuLine { fill: none; stroke: currentColor; stroke-width: 2.2; stroke-linecap: round; transition: opacity 180ms ease; }
+.globalHeaderCompact .globalNav, .globalHeaderCompact .globalBrand { opacity: 0; pointer-events: none; }
+.globalHeaderCompact { position: fixed; min-height: 0; padding: 0; border: 0; pointer-events: none; }
+.globalHeaderCompact .menuTrigger { opacity: 1; pointer-events: auto; transform: translateY(0) rotate(0); }
+.globalHeaderCompact .headerUserCompact { pointer-events: auto; }
+
+.menuPanel { position: fixed; z-index: 140; inset: 0; visibility: hidden; overflow: auto; background: var(--brand-blue); color: var(--brand-yellow); clip-path: inset(0 100% 0 0); transition: clip-path 520ms cubic-bezier(.76,0,.24,1), visibility 0s 520ms; }
+.menuPanelOpen { visibility: visible; clip-path: inset(0); transition-delay: 0s; }
+.menuBackButton { position: absolute; z-index: 2; top: clamp(1.25rem, 3vw, 2.5rem); left: clamp(1.25rem, 4vw, 4.5rem); display: inline-grid; min-height: 50px; grid-template-columns: 28px auto; align-items: center; gap: .65rem; border: 1px solid color-mix(in srgb, var(--brand-yellow) 70%, transparent); border-radius: 999px; background: transparent; padding: .65rem 1rem; color: var(--brand-yellow); font-family: "Segoe UI", Arial, sans-serif; font-size: .8rem; font-weight: 750; cursor: pointer; transition: background-color 180ms ease, color 180ms ease; }
+.menuBackButton:hover, .menuBackButton:focus-visible { background: var(--brand-yellow); color: var(--brand-blue); }
+.menuBackButton svg { width: 28px; height: 28px; }
+.menuPanelInner { display: grid; min-height: 100svh; grid-template-columns: minmax(150px, 0.45fr) minmax(300px, 1fr); align-items: end; gap: 3rem; padding: clamp(6rem, 13vw, 10rem) clamp(1.3rem, 7vw, 7rem) clamp(2rem, 6vw, 5rem); }
+.menuPanelInner > p { max-width: 16ch; margin: 0; color: var(--brand-sky); font-size: 0.9rem; line-height: 1.6; }
+.menuPanel nav { display: grid; }
+.menuPanel nav a { display: grid; grid-template-columns: 3rem 1fr; align-items: baseline; gap: 1rem; padding: 0.2em 0; border-bottom: 1px solid rgba(255,248,196,.3); color: inherit; font-family: var(--font-display), sans-serif; font-size: clamp(2.7rem, 7vw, 7rem); line-height: 0.92; letter-spacing: -0.03em; text-decoration: none; }
+.menuPanel nav a span { font-family: sans-serif; font-size: 0.65rem; letter-spacing: 0.08em; }
+.menuPanel nav a:hover, .menuPanel nav a:focus-visible { color: white; }
+
+@media (max-width: 800px) {
+  .globalHeader { position: fixed; min-height: 0; padding: 0; border: 0; pointer-events: none; }
+  .globalHeader .globalNav, .globalHeader .globalBrand { display: none; }
+  .globalHeader .menuTrigger { opacity: 1; pointer-events: auto; transform: none; }
+  .globalHeader .headerUserCompact { pointer-events: auto; }
+  .menuPanelInner { grid-template-columns: 1fr; align-content: end; }
+  .menuPanel nav a { grid-template-columns: 2rem 1fr; font-size: clamp(2.5rem, 13vw, 4.6rem); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .menuTrigger, .menuPanel { transition-duration: 0.01ms; }
+}

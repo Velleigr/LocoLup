@@ -1,0 +1,10 @@
+.journeyShell{font-family:var(--font-body,"Segoe UI"),sans-serif;color:var(--ink);background:var(--paper);min-height:100svh;padding-top:112px}
+.journeyShell h1,.journeyShell h2,.journeyShell h3{font-family:var(--font-display),sans-serif;font-weight:400;text-wrap:balance;line-height:1.04}
+.journeyShell p{line-height:1.75}.journeyShell input,.journeyShell select,.journeyShell textarea,.journeyShell button:not(.journeyTicket){font-family:inherit;font-size:1rem}
+.journeyBack{position:absolute;top:49px;left:calc(clamp(1rem,2vw,1.6rem) + 108px);z-index:125;font-size:.95rem;color:var(--brand-blue);text-underline-offset:5px}
+.journeyFooter{margin-top:72px;padding:30px 5vw;border-top:1px solid #2a417730;display:flex;justify-content:space-between;gap:24px;font-size:.9rem}
+.journeyTicket{font-family: var(--font-purenotes);position:relative;display:inline-flex;align-items:center;justify-content:center;min-height:66px;padding:20px 36px;background:transparent;color:#fff;border:0;text-decoration:none;font-weight:700;isolation:isolate;transition:transform .25s}
+.journeyTicket::before{content:"";position:absolute;inset:0;z-index:-1;background:var(--brand-green);-webkit-mask:url('/button_background.svg') center/100% 100% no-repeat;mask:url('/button_background.svg') center/100% 100% no-repeat}
+.journeyTicket:hover{transform:translateY(-3px)}.journeyTicket:disabled{opacity:.55;cursor:wait}.journeySource{font-size:.85rem;color:var(--brand-blue);text-underline-offset:4px}
+.journeyShell :focus-visible{outline:3px solid var(--brand-red);outline-offset:5px}.journeyShell input,.journeyShell textarea{caret-color:var(--brand-red)}
+@media(max-width:700px){.journeyShell{padding-top:112px}.journeyFooter{flex-direction:column}.journeyBack{top:44px}.journeyTicket{max-width:100%}}
