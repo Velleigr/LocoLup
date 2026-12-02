@@ -17,7 +17,7 @@ export default async function PremiumPage() {
     <main className="premiumPage">
       <SiteHeader content={main.header} user={headerUser} />
       <div className="premiumShell">
-        <Link className="premiumBackLink" href="/account">{content.backLabel}</Link>
+        {/* <Link className="premiumBackLink" href="/account">{content.backLabel}</Link> */}
         <header className="premiumHeading">
           <h1>{content.title}</h1>
           <p>{content.description}</p>

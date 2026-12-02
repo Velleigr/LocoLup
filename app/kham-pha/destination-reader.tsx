@@ -33,8 +33,6 @@ export default function DestinationReader({
 
   useEffect(() => {
 
-    setActive(sections[0]?.id ?? "");
-
     const nodes =
       mainRef.current?.querySelectorAll<HTMLElement>(
         "section[id]"

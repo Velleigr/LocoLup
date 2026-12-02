@@ -2,17 +2,24 @@
 
 import Image from "next/image";
 import { motion, useReducedMotion, useScroll, useSpring, useTransform, type MotionValue } from "motion/react";
-import { useRef, type CSSProperties } from "react";
+import { useEffect, useRef, useState, type CSSProperties } from "react";
 import type { EditorialPanel, MainPageContent, StackedStory } from "@/types/main-content";
 import { mdToHtml } from "@/lib/markdown";
 
-function JourneyPanel({ panel, progress, index, count }: { panel: EditorialPanel; progress: MotionValue<number>; index: number; count: number }) {
-  const center = count === 1 ? 0.5 : index / (count - 1);
-  const start = Math.max(0, center - 0.25);
-  const end = Math.min(1, center + 0.22);
-  const scale = useTransform(progress, [start, center, end], [0.78, 1, 1]);
-  const opacity = useTransform(progress, [start, center], [0.42, 1]);
+// Trả về true khi màn ≤ 800px (chỉ chạy phía client; mặc định false lúc SSR -> không lệch hydration).
+function useIsMobile() {
+  const [mobile, setMobile] = useState(false);
+  useEffect(() => {
+    const mq = window.matchMedia("(max-width: 800px)");
+    const update = () => setMobile(mq.matches);
+    update();
+    mq.addEventListener("change", update);
+    return () => mq.removeEventListener("change", update);
+  }, []);
+  return mobile;
+}
 
+function JourneyPanel({ panel }: { panel: EditorialPanel }) {
   return (
     <article className="journeyPanel">
       <div className="journeyCopy">
@@ -22,13 +29,13 @@ function JourneyPanel({ panel, progress, index, count }: { panel: EditorialPanel
           <div className="journeyDescription" dangerouslySetInnerHTML={{ __html: mdToHtml(panel.description) }} />
         </div>
       </div>
-      <motion.figure className="journeyPrimary" style={{ scale, opacity }}>
-        <Image src={panel.primaryImage.src} alt={panel.primaryImage.alt} fill sizes="(max-width: 800px) 78vw, 38vw" />
-      </motion.figure>
+      <figure className="journeyPrimary">
+        <Image src={panel.primaryImage.src} alt={panel.primaryImage.alt} fill sizes="(max-width: 800px) 92vw, 38vw" />
+      </figure>
       {panel.secondaryImages.map((image, imageIndex) => (
-        <motion.figure className={`journeySecondary journeySecondary${imageIndex + 1}`} key={image.src} style={{ scale, opacity }}>
-          <Image src={image.src} alt={image.alt} fill sizes="(max-width: 800px) 38vw, 18vw" />
-        </motion.figure>
+        <figure className={`journeySecondary journeySecondary${imageIndex + 1}`} key={image.src}>
+          <Image src={image.src} alt={image.alt} fill sizes="(max-width: 800px) 60vw, 18vw" />
+        </figure>
       ))}
     </article>
   );
@@ -37,6 +44,7 @@ function JourneyPanel({ panel, progress, index, count }: { panel: EditorialPanel
 export function EditorialJourney({ content }: { content: MainPageContent["editorialJourney"] }) {
   const ref = useRef<HTMLElement>(null);
   const reduced = useReducedMotion();
+  const mobile = useIsMobile();
   const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end end"] });
   const smoothProgress = useSpring(scrollYProgress, {
     stiffness: 105,
@@ -59,8 +67,8 @@ export function EditorialJourney({ content }: { content: MainPageContent["editor
     >
       <div className="journeySticky">
         <h2 className="journeyTitle">{content.title}</h2>
-        <motion.div className="journeyTrack" style={{ x: reduced ? 0 : rawX }}>
-          {content.panels.map((panel, index) => <JourneyPanel panel={panel} progress={smoothProgress} index={index} count={content.panels.length} key={panel.index} />)}
+        <motion.div className="journeyTrack" style={{ x: reduced || mobile ? 0 : rawX }}>
+          {content.panels.map((panel) => <JourneyPanel panel={panel} key={panel.index} />)}
         </motion.div>
       </div>
     </section>
@@ -154,21 +162,28 @@ function StackPanel({
   i,
   count,
   progress,
+  story,
+  mobile,
   children,
 }: {
   i: number;
   count: number;
   progress: MotionValue<number>;
+  story: StackedStory;
+  mobile: boolean;
   children: React.ReactNode;
 }) {
   const [start, end] = getStackTiming(i, count);
+  // Mobile: ảnh nằm trong panel nên offset stack nhỏ lại, bớt khoảng trống đầu.
+  const base = mobile ? 5 : 26;
+  const slot = mobile ? 7 : 14;
 
   const y = useTransform(
     progress,
     i === 0 ? [0, 1] : [start, end],
     i === 0
-      ? ["26svh", "26svh"]
-      : ["100svh", `${26 + i * 14}svh`]
+      ? [`${base}svh`, `${base}svh`]
+      : ["100svh", `${base + i * slot}svh`]
   );
 
   return (
@@ -180,6 +195,9 @@ function StackPanel({
         zIndex: 10 + i,
       }}
     >
+      <figure className="stackPanelImg">
+        <Image src={story.image.src} alt={story.image.alt} fill sizes="100vw" />
+      </figure>
       {children}
     </motion.div>
   );
@@ -203,6 +221,7 @@ export function StackedStories({
     mass: 0.5,
     restDelta: 0.0001,
   });
+  const mobile = useIsMobile();
 
   const N = content.stories.length;
 
@@ -241,6 +260,8 @@ export function StackedStories({
               i={i}
               count={N}
               progress={progress}
+              story={story}
+              mobile={mobile}
             >
               <StackHeadRow
                 title={story.title}

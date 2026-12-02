@@ -515,43 +515,9 @@
     margin-top: 30px;
   }
 
+  /* Mobile chỉ lướt dọc -> ẩn hẳn mục lục */
   .villageIndex {
-    position: static;
-    order: -1;
-    margin-bottom: 30px;
-  }
-
-  .villageIndex nav {
-    grid-auto-flow: column;
-    grid-auto-columns: max-content;
-    gap: 8px;
-
-    padding-bottom: 6px;
-    border-left: 0;
-
-    overflow-x: auto;
-    scroll-snap-type: x proximity;
-  }
-
-  .villageIndex nav a {
-    margin-left: 0;
-
-    border-left: 0;
-    border-bottom: 2px solid transparent;
-    border-radius: 10px;
-
-    background: color-mix(
-      in srgb,
-      var(--brand-sky) 40%,
-      var(--paper)
-    );
-
-    scroll-snap-align: start;
-  }
-
-  .villageIndex nav a.villageIndexActive {
-    border-left: 0;
-    border-bottom-color: var(--brand-red);
+    display: none;
   }
 
   .villageArticle .journeyTicket {
