@@ -190,3 +190,8 @@
 @media (prefers-reduced-motion: reduce) {
   .lc-chat-panel, .lc-typing span { animation: none !important; }
 }
+
+/* Mobile: nâng bong bóng chat lên trên thanh bottom-nav cố định */
+@media (max-width: 800px) {
+  .lc-chat-root { bottom: calc(74px + env(safe-area-inset-bottom, 0px)); }
+}

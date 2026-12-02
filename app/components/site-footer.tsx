@@ -1,5 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 import Link from "next/link";
+import MobileBottomNav from "./mobile-bottom-nav";
 import "./site-footer.css";
 
 type NavItem = { label: string; href: string };
@@ -20,6 +21,7 @@ function InstagramIcon() {
 
 export default function SiteFooter({ nav, logo, brand, tagline, copyright }: { nav: NavItem[]; logo: Logo; brand: string; tagline: string; copyright: string }) {
   return (
+    <>
     <footer className="siteFooter">
       <div className="siteFooterGrid">
         <div className="footerCol footerColBrand">
@@ -30,7 +32,7 @@ export default function SiteFooter({ nav, logo, brand, tagline, copyright }: { n
         </div>
 
         <div className="footerCol footerColInfo">
-          <p className="footerTagline">{tagline} Mọi miền tổ quốc nằm dưới một bầu trời những ở những vùng đất khác ta lại có những văn hóa khác để khám phá</p>
+          <p className="footerTagline">{tagline} Mọi miền tổ quốc nằm dưới một bầu trời nhưng ở những vùng đất khác ta lại có những văn hóa khác để khám phá</p>
 
           <div className="footerBlock">
             <p className="footerLabel"><ClockIcon /> Thứ 3 – Thứ 6</p>
@@ -61,5 +63,7 @@ export default function SiteFooter({ nav, logo, brand, tagline, copyright }: { n
         </div>
       </div>
     </footer>
+    <MobileBottomNav />
+    </>
   );
 }

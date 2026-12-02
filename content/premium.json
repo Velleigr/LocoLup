@@ -2,13 +2,18 @@
   "schemaVersion": 1,
   "page": "premium",
   "title": "Chọn nhịp khám phá phù hợp với bạn",
-  "description": "Mở quyền truy cập Premium theo đúng số ngày bạn cần. Thanh toán chưa được kết nối trong giai đoạn này.",
+  "description": "Mở quyền Premium theo đúng số ngày bạn cần cho chuyến đi. Thanh toán chưa được kết nối trong giai đoạn này.",
   "backLabel": "Về hồ sơ",
   "selectLabel": "Chọn gói",
   "pendingMessage": "Thanh toán Premium đang được hoàn thiện. Gói của bạn chưa bị tính phí.",
+  "freeTier": {
+    "name": "Free",
+    "priceVnd": 0,
+    "audience": "Khám phá và lập kế hoạch cơ bản"
+  },
   "plans": [
-    { "id": "premium-3-days", "name": "Ba ngày", "days": 3, "priceUsd": 5, "description": "Một khoảng ngắn để thử trải nghiệm Premium.", "recommended": false },
-    { "id": "premium-5-days", "name": "Năm ngày", "days": 5, "priceUsd": 7, "description": "Đủ thời gian cho một hành trình dài ngày hơn.", "recommended": true },
-    { "id": "premium-7-days", "name": "Bảy ngày", "days": 7, "priceUsd": 9, "description": "Một tuần trọn vẹn để đi sâu vào từng vùng miền.", "recommended": false }
+    { "id": "premium-1-day", "name": "Premium 1 ngày", "days": 1, "priceVnd": 19000, "audience": "Chuyến đi trong ngày", "description": "Vừa đủ cho một ngày khám phá trọn vẹn.", "recommended": false },
+    { "id": "premium-3-days", "name": "Premium 3 ngày", "days": 3, "priceVnd": 49000, "audience": "Du lịch cuối tuần", "description": "Lý tưởng cho một kỳ nghỉ cuối tuần.", "recommended": true },
+    { "id": "premium-5-days", "name": "Premium 5 ngày", "days": 5, "priceVnd": 79000, "audience": "Chuyến đi dài ngày", "description": "Đủ thời gian cho hành trình dài ngày hơn.", "recommended": false }
   ]
 }

@@ -37,6 +37,10 @@
         "href": "/chuyen-dia-phuong"
       },
       {
+        "label": "Cộng đồng",
+        "href": "/cong-dong"
+      },
+      {
         "label": "Bản đồ",
         "href": "/ban-do"
       },
@@ -343,7 +347,7 @@
     ]
   },
   "moreTrail": {
-    "heading": "Và nhiều nữa…",
+    "heading": "Chúng mình tin rằng LÔ CỒ LÚP ra đời để lưu giữ những tên gọi, ký ức và nét đẹp bản địa, giúp bạn khám phá miền đất mới, tìm thấy điều thân quen và thêm yêu những vùng đất Việt Nam.",
     "wheel": {
       "src": "/media/pic/elements/banh_xe.png",
       "alt": "",

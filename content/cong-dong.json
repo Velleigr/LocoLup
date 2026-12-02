@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "page": "cong-dong",
+  "hero": {
+    "title": "Cộng đồng LÔ CỒ LÚP",
+    "subtitle": "Nơi những người yêu vùng miền chia sẻ khoảnh khắc, câu chuyện và kinh nghiệm trên mỗi hành trình.",
+    "composerPrompt": "Bạn đang khám phá điều gì?",
+    "composerPlaceholder": "Chia sẻ một khoảnh khắc, một địa điểm hay một câu chuyện vùng miền…"
+  },
+  "posts": [
+    {
+      "id": "p1",
+      "author": "Ngọc Mai",
+      "location": "Gành Đá Đĩa, Phú Yên",
+      "timeAgo": "2 giờ trước",
+      "image": "/media/pic/destinations/da_dia_1.jpg",
+      "imageAlt": "Gành Đá Đĩa lúc bình minh",
+      "caption": "Dậy từ 4 giờ sáng để kịp đón bình minh ở Gành Đá Đĩa và hoàn toàn xứng đáng. Những khối đá bazan xếp tầng như có bàn tay sắp đặt. Ai đi Phú Yên nhớ ghé nhé!",
+      "likes": 128,
+      "comments": [
+        { "author": "Đăng Khoa", "text": "Khung cảnh quá đã! Mình cũng mê chỗ này." },
+        { "author": "Thanh Lan", "text": "Lưu lại để lần sau đi 📌" }
+      ]
+    },
+    {
+      "id": "p2",
+      "author": "Hữu Đức",
+      "location": "Làng nghề bánh tráng Hòa Đa",
+      "timeAgo": "Hôm qua",
+      "image": "/media/pic/communities/banh_trang.jpg",
+      "imageAlt": "Phơi bánh tráng ở làng Hòa Đa",
+      "caption": "Được các cô chú cho thử tráng bánh tận tay. Nghề thủ công giữ lại bao nhiêu là ký ức của một vùng đất. Trân trọng quá.",
+      "likes": 86,
+      "comments": [
+        { "author": "Hồng Yến", "text": "Bánh tráng Hòa Đa ngon nổi tiếng luôn á." }
+      ]
+    },
+    {
+      "id": "p3",
+      "author": "Thanh Lan",
+      "location": "Mũi Điện, Phú Yên",
+      "timeAgo": "3 ngày trước",
+      "image": "/media/pic/destinations/mui_dien_1.jpg",
+      "imageAlt": "Hải đăng Mũi Điện",
+      "caption": "Điểm đón ánh mặt trời đầu tiên trên đất liền Việt Nam. Gió lồng lộng, biển xanh ngắt. Một buổi sáng khó quên.",
+      "likes": 203,
+      "comments": []
+    },
+    {
+      "id": "p4",
+      "author": "Nguyễn Khanh",
+      "location": "Gành đá đĩa",
+      "timeAgo": "2 giờ trước",
+      "image": "/media/pic/destinations/da_dia_1.jpg",
+      "imageAlt": "Gành Đá Đĩa lúc bình minh",
+      "caption": "Dậy từ 4 giờ sáng để kịp đón bình minh ở Gành Đá Đĩa và hoàn toàn xứng đáng. Ai đi Phú Yên nhớ ghé nhé!",
+      "likes": 10,
+      "comments": []
+    }
+  ]
+}

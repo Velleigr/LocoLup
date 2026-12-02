@@ -2,9 +2,16 @@ export type PremiumPlan = {
   id: string;
   name: string;
   days: number;
-  priceUsd: number;
+  priceVnd: number;
+  audience: string;
   description: string;
   recommended: boolean;
+};
+
+export type FreeTier = {
+  name: string;
+  priceVnd: number;
+  audience: string;
 };
 
 export type PremiumPageContent = {
@@ -15,5 +22,6 @@ export type PremiumPageContent = {
   backLabel: string;
   selectLabel: string;
   pendingMessage: string;
+  freeTier: FreeTier;
   plans: PremiumPlan[];
 };

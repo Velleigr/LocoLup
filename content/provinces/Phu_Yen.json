@@ -73,8 +73,8 @@
         }
       ]
     },
-    "nui-nhan": {
-      "name": "NÚI NHẠN",
+    "thap-nhan": {
+      "name": "THÁP NHẠN",
       "alternateVersion": {
         "introQuote": "“Chiều chiều lại nhớ chiều chiều,\n\nTrông về núi Nhạn mà yêu Tuy Hòa.”",
         "sections": [
@@ -214,7 +214,7 @@
       ]
     },
     "bai-xep": {
-      "name": "Bãi Xép – Gành Ông, Phú Yên",
+      "name": "Bãi Xép - Gành Ông, Phú Yên",
       "visitNotice": "Tình trạng tham quan: Khu du lịch Bãi Xép tạm ngừng đón khách từ 30/9/2024 để triển khai dự án. Tính đến 29/11/2026, chưa tìm thấy thông báo chính thức xác nhận khu du lịch đã mở cửa trở lại. Nếu định ghé, bạn nên hỏi đơn vị quản lý trước khi đi.",
       "sections": [
         {
@@ -490,34 +490,34 @@
       "subtitle": "Trải nghiệm văn hóa thủ công",
       "sections": [
         {
-          "id": "gioi-thieu-so-luoc",
-          "title": "Giới thiệu sơ lược",
-          "body": "Về vùng Tuy An, bạn có thể ghé làng Phú Mỹ, nơi được người dân quen gọi là “làng thúng chai”. Làng hiện thuộc xã Tuy An Bắc, tỉnh Đắk Lắk; trước đây thuộc xã An Dân, huyện Tuy An, tỉnh Phú Yên.\n\nNhững chiếc thúng chai tròn trịa, đan từ tre, là phương tiện quen thuộc của ngư dân miền biển, phục vụ đánh bắt gần bờ, câu mực và vận chuyển hàng hóa từ bờ ra thuyền lớn. Không chỉ là một sản phẩm thủ công, mỗi chiếc thúng còn thể hiện sự khéo léo và kinh nghiệm được truyền qua nhiều thế hệ người thợ."
+          "id": "cau-chuyen-mo-dau",
+          "title": "Câu chuyện mở đầu",
+          "body": "Từ nhiều thế hệ, người dân Phú Mỹ đan thúng chai để ngư dân đi biển và đánh bắt gần bờ. Nghề được người dân từ làng thúng chai An Định xưa mang đến Phú Mỹ khi chuyển về đây lập nghiệp. "
         },
         {
-          "id": "lich-su-va-dau-an",
-          "title": "Lịch sử và dấu ấn",
-          "body": "Nghề đan thúng chai ở Phú Mỹ đã hình thành từ lâu, nhưng hiện chưa có tư liệu xác định chính xác năm ra đời. Theo những ghi chép địa phương, nghề được truyền từ đời này sang đời khác và từng là sinh kế của nhiều gia đình trong làng.\n\nThời kỳ phát triển mạnh, Phú Mỹ có khoảng 50 hộ với hàng trăm lao động làm nghề. Tuy nhiên, sự xuất hiện của thúng composite và thu nhập bấp bênh khiến nhiều người dần bỏ nghề. Đến năm 2026, làng nghề đang có dấu hiệu hồi sinh nhờ mở rộng đầu ra sang các khu du lịch, khách sạn và hoạt động trải nghiệm văn hóa.\n\nĐiểm đặc biệt của thúng chai Phú Mỹ nằm ở kỹ thuật tạo hình bằng **hầm đất** và phương pháp chống thấm truyền thống bằng **phân bò tươi kết hợp dầu rái**. Đây là những bí quyết được người thợ gìn giữ qua nhiều thế hệ."
+          "id": "tu-nan-tre-thanh-thung-chai",
+          "title": "Từ nan tre thành thúng chai",
+          "body": "Tre được chẻ, vót thành nan rồi đan thành tấm mê. Người thợ đặt mê vào khuôn đất, nện và lận vành để tạo dáng tròn. Sau khi phơi, thúng được trét một lớp chống thấm truyền thống rồi quét dầu rái. Một chiếc thúng thường mất khoảng 7-10 ngày để hoàn thành.\n\nĐiểm thú vị là thúng được tạo hình trong hầm đất, giúp đáy bằng và thúng cân hơn. Lớp trét từ phân bò và dầu rái giúp bịt kẽ nan tre, chống thấm và tăng độ bền."
         },
         {
-          "id": "trai-nghiem-tai-cho",
-          "title": "Trải nghiệm tại chỗ",
-          "body": "Đến Phú Mỹ, bạn có thể ghé các cơ sở làm thúng để quan sát quy trình thủ công của người thợ.\n\nMột chiếc thúng chai phải trải qua nhiều công đoạn:\n\n- **Chẻ và vót tre:** Tre mỡ được chọn lọc, chẻ thành nan mỏng rồi phơi nắng.\n- **Đan mê:** Các nan tre được đan khít với nhau để tạo phần đáy và thân thúng.\n- **Lận thúng:** Người thợ đặt mê tre vào hầm đất, dùng chày và dụng cụ chuyên dụng để tạo hình tròn đều.\n- **Nức vành:** Cố định vành tre bằng dây cước để giữ dáng và độ cân bằng.\n- **Chống thấm:** Trét phân bò tươi để lấp các khe nan, sau đó quét dầu rái và phơi nắng để hoàn thiện sản phẩm.\n\nNếu có dịp, hãy thử hỏi người thợ về kỹ thuật lận thúng bằng hầm đất. Đây là công đoạn đòi hỏi nhiều kinh nghiệm vì chỉ cần tạo hình không đều, chiếc thúng có thể mất cân bằng khi xuống nước. Bạn cũng có thể hỏi cơ sở về hoạt động trải nghiệm hoặc thử một công đoạn dưới sự hướng dẫn của người làm nghề."
+          "id": "nguoi-giu-nghe",
+          "title": "Người giữ nghề hôm nay",
+          "body": "Nghệ nhân Trương Văn Trung và Trương Thị Bích Kiều là một trong những gia đình còn làm thúng thủ công. Sau thời gian gặp khó vì thúng composite cạnh tranh, nghề đang có thêm đơn hàng từ khu du lịch và khách muốn tìm hiểu văn hóa địa phương. Thúng chai Phú Mỹ hiện vừa phục vụ ngư dân, vừa được dùng để trang trí và tạo trải nghiệm du lịch. "
         },
         {
-          "id": "thoi-diem-ly-tuong",
-          "title": "Thời điểm lý tưởng",
-          "body": "- **Buổi sáng hoặc ban ngày:** Thích hợp để quan sát các công đoạn làm thúng và trò chuyện với người thợ.\n- **Ngày nắng:** Thuận lợi hơn để xem hoạt động phơi tre, phơi thúng và quét dầu rái.\n- Nên liên hệ trước với cơ sở để xác nhận thời gian sản xuất và khả năng đón khách, tránh đến vào lúc không có hoạt động."
+          "id": "trai-nghiem-tai-lang",
+          "title": "Trải nghiệm tại làng",
+          "body": "Bạn có thể ghé cơ sở sản xuất để xem người thợ đan mê, lận vành và hoàn thiện thúng. Một số cơ sở đón khách tham quan; hãy liên hệ trước nếu muốn xem quy trình hoặc thử một công đoạn."
         },
         {
-          "id": "luu-y-khi-ghe-tham",
-          "title": "Lưu ý khi ghé thăm",
-          "body": "- Xin phép trước khi vào xưởng hoặc chụp ảnh người thợ.\n- Không tự ý chạm vào dụng cụ, nguyên liệu và những chiếc thúng đang hoàn thiện.\n- Cẩn thận khi di chuyển quanh khu vực có hầm đất và dụng cụ sản xuất.\n- Nếu muốn trải nghiệm đan thúng, hãy hỏi người thợ trước và làm theo hướng dẫn.\n- Ưu tiên mua sản phẩm trực tiếp tại cơ sở để ủng hộ người dân giữ nghề."
+          "id": "thong-tin-hanh-trinh",
+          "title": "Thông tin hành trình",
+          "body": "- Địa chỉ: Thôn Phú Mỹ, xã Tuy An Bắc, tỉnh Đắk Lắk; trước đây thuộc xã An Dân, huyện Tuy An, tỉnh Phú Yên.\n- Di chuyển: Từ Tuy Hòa cũ, đi Quốc lộ 1A về phía bắc; hỏi đường đến thôn Phú Mỹ hoặc khu vực cầu Nhân Mỹ.\n- Thời gian gợi ý: Khoảng 45-60 phút nếu tham quan một cơ sở.\n- Lưu ý: Đây là xưởng làm nghề trong khu dân cư. Xin phép trước khi chụp ảnh hoặc chạm vào vật liệu và dụng cụ."
         },
         {
-          "id": "doi-loi-tu-xu-nau",
-          "title": "Đôi lời từ xứ Nẫu",
-          "body": "Có lẽ điều thú vị nhất khi ghé Phú Mỹ không chỉ nằm ở những chiếc thúng chai tròn trịa, mà còn ở cách người thợ biến những thanh tre bình thường thành một phương tiện có thể lênh đênh trên biển.\n\nTừ việc chọn tre, vót nan đến lận vành, trét từng lớp chống thấm, mỗi công đoạn đều cần sự kiên nhẫn và kinh nghiệm. Một chiếc thúng có thể mất nhiều ngày để hoàn thiện, nhưng lại theo ngư dân qua bao chuyến biển.\n\nĐến đây, hãy dành chút thời gian trò chuyện với người thợ và nhìn cách họ làm nghề. Bởi đôi khi, giá trị của một làng nghề không chỉ nằm trong sản phẩm được tạo ra, mà còn ở những đôi tay vẫn đang miệt mài giữ lại nghề của cha ông."
+          "id": "thong-diep-bao-ton",
+          "title": "Thông điệp bảo tồn",
+          "body": "Quan sát cách người thợ tạo hình thúng trong khuôn đất để hiểu vì sao chiếc thúng tròn có thể xoay trở linh hoạt và khó bị lật trên mặt nước."
         }
       ]
     },

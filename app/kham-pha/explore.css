@@ -77,10 +77,8 @@
 
 @media(max-width:860px){
   .destLayout{grid-template-columns:1fr;gap:0;margin-top:20px}
-  .destIndex{position:static;order:-1;margin-bottom:26px}
-  .destIndex nav{grid-auto-flow:column;grid-auto-columns:max-content;gap:8px;border-left:0;overflow-x:auto;padding-bottom:6px}
-  .destIndex nav a{border-left:0;border-bottom:2px solid transparent;margin-left:0;background:color-mix(in srgb,var(--brand-sky) 40%,var(--paper));border-radius:10px}
-  .destIndex nav a.destIndexActive{border-left:0;border-bottom-color:var(--brand-red)}
+  /* Mobile chỉ lướt dọc -> ẩn hẳn mục lục */
+  .destIndex{display:none}
 }
 
 /* Markdown prose trong destination reader */
