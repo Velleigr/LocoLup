@@ -63,7 +63,14 @@ export default function ChatBubble() {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({
-          messages: next.map((m) => ({ role: m.role, text: m.text })),
+        messages: next
+          .filter((m) => !m.error)
+          .slice(1)
+          .slice(-12)
+          .map((m) => ({
+            role: m.role,
+            text: m.text,
+          })),
         }),
       });
       const data = await res.json();
